@@ -1,0 +1,5 @@
+.astra63-page{--green:#0f6b62;--lime:#d3ece8;--bg:#f3f8f7;--border:#d9e6e3;--ink:#1f3835}
+.astra63-page .filter-dock{background:rgba(243,248,247,.97)}
+.astra63-page .media-preview .image-fallback{background:#dcedea;color:#0f6b62}
+.astra63-page .card.is-playing{border-color:#79b5ac;box-shadow:0 0 0 2px #d3ece8}
+.preview-note a{color:var(--green);font-weight:650;text-decoration:underline;text-underline-offset:3px}

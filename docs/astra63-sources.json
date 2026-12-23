@@ -1,0 +1,1869 @@
+{
+  "reviewedAtUTC": "2026-12-23",
+  "released": "2026-12-11",
+  "announcement": "https://openai.com/index/introducing-gpt-6-3-astra/",
+  "discovery": [
+    "https://github.com/flowith-ai/awesome-gpt-6.3-astra"
+  ],
+  "checks": {
+    "workflowsReproduced": false
+  },
+  "cases": [
+    {
+      "id": "astra63-2131466959531442389",
+      "source": "https://x.com/OpenAI/status/2131466959531442389",
+      "author": "OpenAI",
+      "handle": "@OpenAI",
+      "published": "2026-12-11T19:11:38.000Z",
+      "videoId": "2131461993253273600",
+      "video": "https://video.twimg.com/amplify_video/2131461993253273600/vid/avc1/1280x720/2kckLYsN-AznlCTa.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/media/HZSqUCta8AA8gsE.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131841074440118479",
+      "source": "https://x.com/Elizaveta_ai/status/2131841074440118479",
+      "author": "Elizaveta Zabrodskaya",
+      "handle": "@Elizaveta_ai",
+      "published": "2026-12-12T19:58:14.000Z",
+      "videoId": "2131841008300101632",
+      "video": "https://video.twimg.com/amplify_video/2131841008300101632/vid/avc1/784x720/96UIPPHUxxjMDpry.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131841008300101632/img/EgRuwue5uhBOBeKM.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131471102853722370",
+      "source": "https://x.com/TheMoustafa_/status/2131471102853722370",
+      "author": "Moustafa Elhadary",
+      "handle": "@TheMoustafa_",
+      "published": "2026-12-11T19:28:06.000Z",
+      "videoId": "2131468514510901248",
+      "video": "https://video.twimg.com/amplify_video/2131468514510901248/vid/avc1/1440x720/kVJX0mP9Nd6ifT6X.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131468514510901248/img/SsBqMYfjz5F1Xj1O.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131474253505573013",
+      "source": "https://x.com/mattshumer_/status/2131474253505573013",
+      "author": "Matt Shumer",
+      "handle": "@mattshumer_",
+      "published": "2026-12-11T19:40:37.000Z",
+      "videoId": "2131474037519921152",
+      "video": "https://video.twimg.com/amplify_video/2131474037519921152/vid/avc1/1370x720/w5ZN8EPeNHnAzvOS.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131474037519921152/img/wh2qEhDb9W9OmStM.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://www.spawn.co/@mattshumer/aftershock",
+      "code": null
+    },
+    {
+      "id": "astra63-2131470229683548483",
+      "source": "https://x.com/sharifshameem/status/2131470229683548483",
+      "author": "Sharif Shameem",
+      "handle": "@sharifshameem",
+      "published": "2026-12-11T19:24:38.000Z",
+      "videoId": "2131468268355637248",
+      "video": "https://video.twimg.com/amplify_video/2131468268355637248/vid/avc1/1280x720/b0BpEb4jiYttnpWv.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131468268355637248/img/okEkGGGRp1eaJiaX.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131776178218561556",
+      "source": "https://x.com/matteodotsui/status/2131776178218561556",
+      "author": "Matteo",
+      "handle": "@matteodotsui",
+      "published": "2026-12-12T15:40:22.000Z",
+      "videoId": "2131776092750913537",
+      "video": "https://video.twimg.com/amplify_video/2131776092750913537/vid/avc1/1280x720/vqRyRLEoY9I2CNqK.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131776092750913537/img/KqrX59CMlfsy_rso.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": false
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131513729556815971",
+      "source": "https://x.com/gakonst/status/2131513729556815971",
+      "author": "Georgios Konstantopoulos",
+      "handle": "@gakonst",
+      "published": "2026-12-11T22:17:29.000Z",
+      "videoId": "2131513622597890048",
+      "video": "https://video.twimg.com/amplify_video/2131513622597890048/vid/avc1/1280x720/a3EDmKL82rmJe57a.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131513622597890048/img/wU_D1kxWik3LcG82.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131676819099361417",
+      "source": "https://x.com/Dimillian/status/2131676819099361417",
+      "author": "Thomas Ricouard",
+      "handle": "@Dimillian",
+      "published": "2026-12-12T09:05:32.000Z",
+      "videoId": "2131676259318939648",
+      "video": "https://video.twimg.com/amplify_video/2131676259318939648/vid/avc1/1280x720/LtcVY__GzWEGW9qk.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131676259318939648/img/QWalpnq3MUB8JRuK.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/",
+      "code": null
+    },
+    {
+      "id": "astra63-2131553197080576035",
+      "source": "https://x.com/TokenGremlin/status/2131553197080576035",
+      "author": "Token Gremlin",
+      "handle": "@TokenGremlin",
+      "published": "2026-12-12T00:54:19.000Z",
+      "videoId": "2131553070819446785",
+      "video": "https://video.twimg.com/amplify_video/2131553070819446785/vid/avc1/1280x720/Rgn_NlEOVj6yCBWQ.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131553070819446785/img/o0dI1g4WJSqz8Q2_.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2132139799821820360",
+      "source": "https://x.com/kevin_t_ngo/status/2132139799821820360",
+      "author": "Kevin Ngo",
+      "handle": "@kevin_t_ngo",
+      "published": "2026-12-13T15:45:16.000Z",
+      "videoId": "2132138580537692160",
+      "video": "https://video.twimg.com/amplify_video/2132138580537692160/vid/avc1/1280x720/XRU57SkAwWUwU53P.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2132138580537692160/img/BKkrNxCEnRiDYblZ.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131707015533871262",
+      "source": "https://x.com/norio/status/2131707015533871262",
+      "author": "norio",
+      "handle": "@norio",
+      "published": "2026-12-12T11:05:32.000Z",
+      "videoId": "2131705034618687488",
+      "video": "https://video.twimg.com/amplify_video/2131705034618687488/vid/avc1/1280x720/UUV2vkjCJyuwoWYC.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131705034618687488/img/QBH0ZxNgX7XSuPoT.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131483662709592168",
+      "source": "https://x.com/MatthewBerman/status/2131483662709592168",
+      "author": "Matthew Berman",
+      "handle": "@MatthewBerman",
+      "published": "2026-12-11T20:18:00.000Z",
+      "videoId": "2131483325835694080",
+      "video": "https://video.twimg.com/amplify_video/2131483325835694080/vid/avc1/720x1280/nQJJF35-jk5i0Rf3.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131483325835694080/img/1x9RnV1okX7XhD6d.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131472985521607127",
+      "source": "https://x.com/theo/status/2131472985521607127",
+      "author": "Theo - t3.gg",
+      "handle": "@theo",
+      "published": "2026-12-11T19:35:35.000Z",
+      "videoId": "2131472570616872960",
+      "video": "https://video.twimg.com/amplify_video/2131472570616872960/vid/avc1/1280x720/9fH2J4d2hWQI2eY4.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131472570616872960/img/RR8bFsgGu0tM-SBu.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131543256177750305",
+      "source": "https://x.com/_mnat_/status/2131543256177750305",
+      "author": "mahesh",
+      "handle": "@_mnat_",
+      "published": "2026-12-12T00:14:49.000Z",
+      "videoId": "2131542619528556545",
+      "video": "https://video.twimg.com/amplify_video/2131542619528556545/vid/avc1/720x900/p52HK1D7ziTnwrJC.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131542619528556545/img/f26ZYLPuQabJVfuz.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131492760255369600",
+      "source": "https://x.com/0x00B1/status/2131492760255369600",
+      "author": "Allen Goodman",
+      "handle": "@0x00B1",
+      "published": "2026-12-11T20:54:09.000Z",
+      "videoId": "2131492364266934272",
+      "video": "https://video.twimg.com/amplify_video/2131492364266934272/vid/avc1/1280x720/tWWuEd9G7dle1fpm.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131492364266934272/img/-S3Tl_9X2rtIkWKh.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131546330287784256",
+      "source": "https://x.com/TokenGremlin/status/2131546330287784256",
+      "author": "Token Gremlin",
+      "handle": "@TokenGremlin",
+      "published": "2026-12-12T00:27:02.000Z",
+      "videoId": "2131546136460537856",
+      "video": "https://video.twimg.com/amplify_video/2131546136460537856/vid/avc1/1280x720/Ju_9i1ZaXd1yvLEK.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131546136460537856/img/5adVTRQ3ozlDhAUa.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://blackrain-last-district-7gz.tokengremlin.chatgpt.site",
+      "code": null
+    },
+    {
+      "id": "astra63-2131606865507414464",
+      "source": "https://x.com/adrianabelarde/status/2131606865507414464",
+      "author": "adrian (adi)",
+      "handle": "@adrianabelarde",
+      "published": "2026-12-12T04:27:34.000Z",
+      "videoId": "2131606757634183168",
+      "video": "https://video.twimg.com/amplify_video/2131606757634183168/vid/avc1/1414x720/P9C57fpwZLdZ2_qb.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131606757634183168/img/Blx9eGFVXOJ57AAg.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": false
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131877531280347304",
+      "source": "https://x.com/krishnerkar/status/2131877531280347304",
+      "author": "krish",
+      "handle": "@krishnerkar",
+      "published": "2026-12-12T22:23:06.000Z",
+      "videoId": "2131872402816765952",
+      "video": "https://video.twimg.com/amplify_video/2131872402816765952/vid/avc1/1280x720/fyewidno8X867Utj.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131872402816765952/img/Xe0SxlHfebtWsjdg.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131478217202823298",
+      "source": "https://x.com/OpenAI/status/2131478217202823298",
+      "author": "OpenAI",
+      "handle": "@OpenAI",
+      "published": "2026-12-11T19:56:22.000Z",
+      "videoId": "2131477596219289600",
+      "video": "https://video.twimg.com/amplify_video/2131477596219289600/vid/avc1/1280x720/mi7s67vpJIs-FM2y.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/media/HZSqgcpa8AAqene.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131468152685121921",
+      "source": "https://x.com/Dimillian/status/2131468152685121921",
+      "author": "Thomas Ricouard",
+      "handle": "@Dimillian",
+      "published": "2026-12-11T19:16:23.000Z",
+      "videoId": "2131286426536792064",
+      "video": "https://video.twimg.com/amplify_video/2131286426536792064/vid/avc1/1718x720/OGJL0ke9ANz7QVri.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131286426536792064/img/DxmP4aAt6yYkazbw.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131961432640258138",
+      "source": "https://x.com/_mnat_/status/2131961432640258138",
+      "author": "mahesh",
+      "handle": "@_mnat_",
+      "published": "2026-12-13T03:56:30.000Z",
+      "videoId": "2131960696363765760",
+      "video": "https://video.twimg.com/amplify_video/2131960696363765760/vid/avc1/854x720/ZKbehz_KFHjTUeKV.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131960696363765760/img/L7ASGfRAW9g9BrVU.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://natamai.com/guitar",
+      "code": null
+    },
+    {
+      "id": "astra63-2131468244158726622",
+      "source": "https://x.com/skirano/status/2131468244158726622",
+      "author": "Pietro Schirano",
+      "handle": "@skirano",
+      "published": "2026-12-11T19:16:44.000Z",
+      "videoId": "2131466621113769984",
+      "video": "https://video.twimg.com/amplify_video/2131466621113769984/vid/avc1/1280x720/s14p3UtDJUmgyEdc.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131466621113769984/img/q5mB70q-CNTTHPx4.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131796004521603208",
+      "source": "https://x.com/Nostroah/status/2131796004521603208",
+      "author": "Noah Zingler-Sternig",
+      "handle": "@Nostroah",
+      "published": "2026-12-12T16:59:08.000Z",
+      "videoId": "2131795437103329280",
+      "video": "https://video.twimg.com/amplify_video/2131795437103329280/vid/avc1/720x900/Brwu9pKJXYCaeuJr.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131795437103329280/img/j7m4qmHWrIfvTtQB.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131482130106773628",
+      "source": "https://x.com/davis7/status/2131482130106773628",
+      "author": "Ben Davis",
+      "handle": "@davis7",
+      "published": "2026-12-11T20:11:55.000Z",
+      "videoId": "2131474850430803968",
+      "video": "https://video.twimg.com/amplify_video/2131474850430803968/vid/avc1/1280x720/N1JdfjNAKY8gFgAr.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131474850430803968/img/xU4ScYseW2Dnz86M.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131516978896703535",
+      "source": "https://x.com/ChatGPT/status/2131516978896703535",
+      "author": "ChatGPT",
+      "handle": "@ChatGPT",
+      "published": "2026-12-11T22:30:24.000Z",
+      "videoId": "2131516150018404352",
+      "video": "https://video.twimg.com/amplify_video/2131516150018404352/vid/avc1/1280x720/g2VJ54dRetQJzkHg.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131516150018404352/img/0IaLb3jdemurvzGN.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131535183144996911",
+      "source": "https://x.com/Khazix0918/status/2131535183144996911",
+      "author": "数字生命卡兹克",
+      "handle": "@Khazix0918",
+      "published": "2026-12-11T23:42:44.000Z",
+      "videoId": "2131534807645696000",
+      "video": "https://video.twimg.com/amplify_video/2131534807645696000/vid/avc1/1280x720/c4bZj-1YKgnZpcAm.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131534807645696000/img/OBXStcrNXHPA3BnB.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2132073866931712415",
+      "source": "https://x.com/Stefan_3D_AI/status/2132073866931712415",
+      "author": "Stefan 3D AI",
+      "handle": "@Stefan_3D_AI",
+      "published": "2026-12-13T11:23:16.000Z",
+      "videoId": "2132073420552851457",
+      "video": "https://video.twimg.com/amplify_video/2132073420552851457/vid/avc1/1280x720/2vts4ajA9KrAVjSJ.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2132073420552851457/img/TGnqq7Ue6JL5B71b.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131579293029597259",
+      "source": "https://x.com/studio_yebisu/status/2131579293029597259",
+      "author": "StudioYebisu",
+      "handle": "@studio_yebisu",
+      "published": "2026-12-12T02:38:00.000Z",
+      "videoId": "2131579184141185025",
+      "video": "https://video.twimg.com/amplify_video/2131579184141185025/vid/avc1/1440x720/R5yF9JNKvckMwfYl.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131579184141185025/img/qwXyeJ6WtQ8EdRGQ.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131778137688023147",
+      "source": "https://x.com/amjustadam/status/2131778137688023147",
+      "author": "ADAM 🌠",
+      "handle": "@amjustadam",
+      "published": "2026-12-12T15:48:09.000Z",
+      "videoId": "2131778084617453568",
+      "video": "https://video.twimg.com/amplify_video/2131778084617453568/vid/avc1/1280x720/kRGx7T2JWqMCb6i2.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131778084617453568/img/hXEAu0XcD_Gkr2fr.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131487507871322476",
+      "source": "https://x.com/petergostev/status/2131487507871322476",
+      "author": "Peter Gostev",
+      "handle": "@petergostev",
+      "published": "2026-12-11T20:33:17.000Z",
+      "videoId": "2131487348881809411",
+      "video": "https://video.twimg.com/amplify_video/2131487348881809411/vid/avc1/720x900/q5vLad04ii2TcaMS.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131487348881809411/img/M7SSjOCf_Bk0um6c.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131741919051137442",
+      "source": "https://x.com/teKa088/status/2131741919051137442",
+      "author": "teKa",
+      "handle": "@teKa088",
+      "published": "2026-12-12T13:24:14.000Z",
+      "videoId": "2131740989156929536",
+      "video": "https://video.twimg.com/amplify_video/2131740989156929536/vid/avc1/1280x720/VRjNibK7jfF2599w.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131740989156929536/img/0JKbU8DydBYkcuZy.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": false
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2132056423597322548",
+      "source": "https://x.com/josegarciaor/status/2132056423597322548",
+      "author": "José Carlos",
+      "handle": "@josegarciaor",
+      "published": "2026-12-13T10:13:57.000Z",
+      "videoId": "2132055493120004096",
+      "video": "https://video.twimg.com/amplify_video/2132055493120004096/vid/avc1/1280x720/6HK4R3hZopkTW4bx.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2132055493120004096/img/2ej_jX1iWhsed1Xj.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": false
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131524861654876578",
+      "source": "https://x.com/gamemangaanime/status/2131524861654876578",
+      "author": "ち～ぽん✨🤔",
+      "handle": "@gamemangaanime",
+      "published": "2026-12-11T23:01:43.000Z",
+      "videoId": "2131524507374694400",
+      "video": "https://video.twimg.com/amplify_video/2131524507374694400/vid/avc1/1280x720/SfdpmmdqStgJq9PF.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131524507374694400/img/POpu6fyC_XrC-sGQ.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2132068458120847505",
+      "source": "https://x.com/chetanankola/status/2132068458120847505",
+      "author": "Chetan Ankola",
+      "handle": "@chetanankola",
+      "published": "2026-12-13T11:01:46.000Z",
+      "videoId": "2132068272992641024",
+      "video": "https://video.twimg.com/amplify_video/2132068272992641024/vid/avc1/1106x720/_eaMk3Czp1iKWiqh.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2132068272992641024/img/GWfPrXa6TOuuSt4w.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131899404621922799",
+      "source": "https://x.com/NawafAi_/status/2131899404621922799",
+      "author": "نواف | Nawaf",
+      "handle": "@NawafAi_",
+      "published": "2026-12-12T23:50:01.000Z",
+      "videoId": "2131894722964705280",
+      "video": "https://video.twimg.com/amplify_video/2131894722964705280/vid/avc1/1280x720/8GU-6AlxUWukR5P7.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131894722964705280/img/YONFkMMq-MHjO8yx.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://bustan-al-naseem.n200n.chatgpt.site",
+      "code": null
+    },
+    {
+      "id": "astra63-2131738485178486833",
+      "source": "https://x.com/filicroval/status/2131738485178486833",
+      "author": "filipe",
+      "handle": "@filicroval",
+      "published": "2026-12-12T13:10:35.000Z",
+      "videoId": "2131736495778054144",
+      "video": "https://video.twimg.com/amplify_video/2131736495778054144/vid/avc1/720x810/K_mwxbuHanYRAw7G.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131736495778054144/img/qB0ZETkdFlizVWKL.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131719018994139469",
+      "source": "https://x.com/finnardley/status/2131719018994139469",
+      "author": "Finn",
+      "handle": "@finnardley",
+      "published": "2026-12-12T11:53:14.000Z",
+      "videoId": "2131715365180723200",
+      "video": "https://video.twimg.com/amplify_video/2131715365180723200/vid/avc1/1280x720/qXqVzYUATQ6RcjFZ.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131715365180723200/img/5pw7Gq8knyQ9bXct.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131744659064172714",
+      "source": "https://x.com/TacKn79/status/2131744659064172714",
+      "author": "TacK'n from ストイック高校",
+      "handle": "@TacKn79",
+      "published": "2026-12-12T13:35:07.000Z",
+      "videoId": "2131744611022630912",
+      "video": "https://video.twimg.com/amplify_video/2131744611022630912/vid/avc1/1280x720/13mpIs4YgSRxFLP2.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131744611022630912/img/pZKK7-60CxAEfjEW.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131561938668945746",
+      "source": "https://x.com/akakuma0219/status/2131561938668945746",
+      "author": "あかくま屋",
+      "handle": "@akakuma0219",
+      "published": "2026-12-12T01:29:03.000Z",
+      "videoId": "2131561086994497536",
+      "video": "https://video.twimg.com/amplify_video/2131561086994497536/vid/avc1/1280x720/d8seq1bxuJTzncdj.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131561086994497536/img/zKp-h-R_0_nFpOG4.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://blacktide.ododo1981.chatgpt.site",
+      "code": null
+    },
+    {
+      "id": "astra63-2131983240953229429",
+      "source": "https://x.com/AieAiillust/status/2131983240953229429",
+      "author": "藍江@AIart",
+      "handle": "@AieAiillust",
+      "published": "2026-12-13T05:23:09.000Z",
+      "videoId": "2131981948067467264",
+      "video": "https://video.twimg.com/amplify_video/2131981948067467264/vid/avc1/1280x720/7xEuKKSM183rM_qm.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131981948067467264/img/EZJOc0ssyEFXkc2H.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2132064425373016086",
+      "source": "https://x.com/norio/status/2132064425373016086",
+      "author": "norio",
+      "handle": "@norio",
+      "published": "2026-12-13T10:45:45.000Z",
+      "videoId": "2132063135528067072",
+      "video": "https://video.twimg.com/amplify_video/2132063135528067072/vid/avc1/1280x720/9bQvX1YKnyF4uxJ-.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2132063135528067072/img/3A7yzac1Gmggk3lf.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131511624758669562",
+      "source": "https://x.com/pter/status/2131511624758669562",
+      "author": "Peter Vidani",
+      "handle": "@pter",
+      "published": "2026-12-11T22:09:07.000Z",
+      "videoId": "2131508721465663488",
+      "video": "https://video.twimg.com/amplify_video/2131508721465663488/vid/avc1/1280x720/98N3DUzNyzZ2Zn4b.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131508721465663488/img/hm9Z33VnQKuHIhrU.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": false
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2132077414171996341",
+      "source": "https://x.com/takanashi_lab/status/2132077414171996341",
+      "author": "小鳥遊ねむ",
+      "handle": "@takanashi_lab",
+      "published": "2026-12-13T11:37:22.000Z",
+      "videoId": "2132077386913181696",
+      "video": "https://video.twimg.com/amplify_video/2132077386913181696/vid/avc1/1280x720/_KdQw4iBbDtDouYc.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2132077386913181696/img/XoW4q82vf1rTyUzF.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": false
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131507984966504682",
+      "source": "https://x.com/DeryaTR_/status/2131507984966504682",
+      "author": "Derya Unutmaz, MD",
+      "handle": "@DeryaTR_",
+      "published": "2026-12-11T21:54:39.000Z",
+      "videoId": "2131507766837530624",
+      "video": "https://video.twimg.com/amplify_video/2131507766837530624/vid/avc1/1280x720/JM4LjPiqczIjJaow.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131507766837530624/img/yU1vZXQi-b-nWIjz.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131905357698252957",
+      "source": "https://x.com/realfrankwilder/status/2131905357698252957",
+      "author": "Frank Wilder",
+      "handle": "@realfrankwilder",
+      "published": "2026-12-13T00:13:40.000Z",
+      "videoId": "2131899656699551744",
+      "video": "https://video.twimg.com/amplify_video/2131899656699551744/vid/avc1/1280x720/RP7_QqGaeU9KmvQk.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131899656699551744/img/jPM9W36_2AT6e9f7.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2132004419512549836",
+      "source": "https://x.com/goodside/status/2132004419512549836",
+      "author": "Riley Goodside",
+      "handle": "@goodside",
+      "published": "2026-12-13T06:47:18.000Z",
+      "videoId": "2132003113934499840",
+      "video": "https://video.twimg.com/amplify_video/2132003113934499840/vid/avc1/1280x720/cFuocDs2i0LmZjVv.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2132003113934499840/img/CJf0Jx0ol3WUkwiV.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131582084250567106",
+      "source": "https://x.com/_MaxBlade/status/2131582084250567106",
+      "author": "Max Blade",
+      "handle": "@_MaxBlade",
+      "published": "2026-12-12T02:49:06.000Z",
+      "videoId": "2131581756159451137",
+      "video": "https://video.twimg.com/amplify_video/2131581756159451137/vid/avc1/1280x720/jJNtoVhtmg-f0klz.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131581756159451137/img/o82yxxRJcHvPzflt.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131740127005483303",
+      "source": "https://x.com/Kellyv_ai/status/2131740127005483303",
+      "author": "KellyV",
+      "handle": "@Kellyv_ai",
+      "published": "2026-12-12T13:17:06.000Z",
+      "videoId": "2131739181332512768",
+      "video": "https://video.twimg.com/amplify_video/2131739181332512768/vid/avc1/1280x720/SJ5TlHSmtYpWh2rw.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131739181332512768/img/1fO1mldOON2hz9M4.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": false
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131750398017012027",
+      "source": "https://x.com/_wangbooth/status/2131750398017012027",
+      "author": "WangBooth 王布斯",
+      "handle": "@_wangbooth",
+      "published": "2026-12-12T13:57:55.000Z",
+      "videoId": "2131747433516265472",
+      "video": "https://video.twimg.com/amplify_video/2131747433516265472/vid/avc1/720x1280/Z267T61ZWx8Ly2sz.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131747433516265472/img/0UWgsk-sBrDmq8ZR.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131782281404506400",
+      "source": "https://x.com/LanzhiAI/status/2131782281404506400",
+      "author": "澜知 AI",
+      "handle": "@LanzhiAI",
+      "published": "2026-12-12T16:04:37.000Z",
+      "videoId": "2131781736946077696",
+      "video": "https://video.twimg.com/amplify_video/2131781736946077696/vid/avc1/1280x720/maqkr7kkJkDdjPIt.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131781736946077696/img/JxpjMruHuZ2RuxIO.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131605814012154240",
+      "source": "https://x.com/venturetwins/status/2131605814012154240",
+      "author": "Justine Moore",
+      "handle": "@venturetwins",
+      "published": "2026-12-12T04:23:24.000Z",
+      "videoId": "2131605771993718784",
+      "video": "https://video.twimg.com/amplify_video/2131605771993718784/vid/avc1/540x960/6uqmavrdQiMeJyVl.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131605771993718784/img/gHEnhysn52Gsgl5X.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131536108823662964",
+      "source": "https://x.com/Khazix0918/status/2131536108823662964",
+      "author": "数字生命卡兹克",
+      "handle": "@Khazix0918",
+      "published": "2026-12-11T23:46:25.000Z",
+      "videoId": "2131535849691209728",
+      "video": "https://video.twimg.com/amplify_video/2131535849691209728/vid/avc1/1280x720/K1ly2Mj9R2y1u6WL.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131535849691209728/img/rjWzKf0jfwkPeWcN.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131570192144908325",
+      "source": "https://x.com/0interestrates/status/2131570192144908325",
+      "author": "rahul",
+      "handle": "@0interestrates",
+      "published": "2026-12-12T02:01:51.000Z",
+      "videoId": "2131564212166262784",
+      "video": "https://video.twimg.com/amplify_video/2131564212166262784/vid/avc1/1280x720/PS3KhBcrYyweqLWe.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131564212166262784/img/x_guOdoSBnRw7fS8.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131522912675156443",
+      "source": "https://x.com/kimmonismus/status/2131522912675156443",
+      "author": "Chubby♨️",
+      "handle": "@kimmonismus",
+      "published": "2026-12-11T22:53:58.000Z",
+      "videoId": "2131521688105791488",
+      "video": "https://video.twimg.com/amplify_video/2131521688105791488/vid/avc1/1280x720/T4ytv6PpaZtnQ-rq.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131521688105791488/img/d6II_enIrrAVhevs.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131720868820656458",
+      "source": "https://x.com/petergostev/status/2131720868820656458",
+      "author": "Peter Gostev",
+      "handle": "@petergostev",
+      "published": "2026-12-12T12:00:35.000Z",
+      "videoId": "2131718597865041920",
+      "video": "https://video.twimg.com/amplify_video/2131718597865041920/vid/avc1/1280x720/E9P_rOXxU5fBLG5a.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131718597865041920/img/AjXs52Fpj1XvZzqK.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://fruup.petergostev.chatgpt.site",
+      "code": null
+    },
+    {
+      "id": "astra63-2131481862354723192",
+      "source": "https://x.com/nickbaumann_/status/2131481862354723192",
+      "author": "Nick",
+      "handle": "@nickbaumann_",
+      "published": "2026-12-11T20:10:51.000Z",
+      "videoId": "2131481831237136384",
+      "video": "https://video.twimg.com/amplify_video/2131481831237136384/vid/avc1/720x720/cSf3kii6fbM_409L.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131481831237136384/img/wD2KzpLRA8iZR2E3.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131508442670227759",
+      "source": "https://x.com/ctgptlb/status/2131508442670227759",
+      "author": "AGIラボ",
+      "handle": "@ctgptlb",
+      "published": "2026-12-11T21:56:28.000Z",
+      "videoId": "2131507245624279040",
+      "video": "https://video.twimg.com/amplify_video/2131507245624279040/vid/avc1/922x720/3iNkHZJ0iCgfs7Ii.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131507245624279040/img/6ylH_g_o0JFZv-yo.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131497013447729453",
+      "source": "https://x.com/OpenAIDevs/status/2131497013447729453",
+      "author": "OpenAI Developers",
+      "handle": "@OpenAIDevs",
+      "published": "2026-12-11T21:11:03.000Z",
+      "videoId": "2131494607926202368",
+      "video": "https://video.twimg.com/amplify_video/2131494607926202368/vid/avc1/1280x720/MDCdHvR7m_dpgdGG.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/media/HZSZUR3WoAALTJA.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131615964735348974",
+      "source": "https://x.com/korodesign/status/2131615964735348974",
+      "author": "KORO",
+      "handle": "@korodesign",
+      "published": "2026-12-12T05:03:44.000Z",
+      "videoId": "2131602929002098688",
+      "video": "https://video.twimg.com/amplify_video/2131602929002098688/vid/avc1/720x1080/Dsq23CQ_87BTk2l8.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131602929002098688/img/bMKT_iaLcQB1WCnU.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": false
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131903887515038140",
+      "source": "https://x.com/Kiratchi0328/status/2131903887515038140",
+      "author": "きらっち＠金なし無職求職中",
+      "handle": "@Kiratchi0328",
+      "published": "2026-12-13T00:07:50.000Z",
+      "videoId": "2131903808125214720",
+      "video": "https://video.twimg.com/amplify_video/2131903808125214720/vid/avc1/1280x720/U6npr4hJOS1YIFzy.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131903808125214720/img/8EYaH7MrepbklwUu.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131932917278654816",
+      "source": "https://x.com/_hansonw/status/2131932917278654816",
+      "author": "Hanson Wen",
+      "handle": "@_hansonw",
+      "published": "2026-12-13T02:03:11.000Z",
+      "videoId": "2131931866307670016",
+      "video": "https://video.twimg.com/amplify_video/2131931866307670016/vid/avc1/720x720/pVmuS5eHItKJjojT.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131931866307670016/img/4KLEHLOe62EyEHCc.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": false
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131825651758125216",
+      "source": "https://x.com/OdinLovis/status/2131825651758125216",
+      "author": "Lovis Odin",
+      "handle": "@OdinLovis",
+      "published": "2026-12-12T18:56:57.000Z",
+      "videoId": "2131825545273057280",
+      "video": "https://video.twimg.com/amplify_video/2131825545273057280/vid/avc1/1280x720/Y56s1_KcAoupMRAk.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131825545273057280/img/Ms3snE8pKnM5cmEe.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://cloud-lab-lovis.vercel.app",
+      "code": "https://github.com/lovisdotio/cloud-lab"
+    },
+    {
+      "id": "astra63-2131821471932751977",
+      "source": "https://x.com/simonxxoo/status/2131821471932751977",
+      "author": "Simon Lee",
+      "handle": "@simonxxoo",
+      "published": "2026-12-12T18:40:20.000Z",
+      "videoId": "2131819838133907457",
+      "video": "https://video.twimg.com/amplify_video/2131819838133907457/vid/avc1/720x1280/hAiWjWb8VSsB_yLj.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/media/HZW_g6dbAAAl1Y8.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131555404312420671",
+      "source": "https://x.com/aurai_aiart/status/2131555404312420671",
+      "author": "AurAi-あうら",
+      "handle": "@aurai_aiart",
+      "published": "2026-12-12T01:03:05.000Z",
+      "videoId": "2131555320480837632",
+      "video": "https://video.twimg.com/amplify_video/2131555320480837632/vid/avc1/1280x720/MKTGbZ6ABByqMXHe.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131555320480837632/img/nIXfpbIy8WmpUNbB.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2132112019973341548",
+      "source": "https://x.com/blueemi99/status/2132112019973341548",
+      "author": "bluedev",
+      "handle": "@blueemi99",
+      "published": "2026-12-13T13:54:52.000Z",
+      "videoId": "2132111832064114688",
+      "video": "https://video.twimg.com/amplify_video/2132111832064114688/vid/avc1/1728x720/Cb0bfH6w78OU3EiE.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2132111832064114688/img/zpVVHXVRi-h7iPOY.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131592670812504109",
+      "source": "https://x.com/ann_nnng/status/2131592670812504109",
+      "author": "Ann Nguyen",
+      "handle": "@ann_nnng",
+      "published": "2026-12-12T03:31:10.000Z",
+      "videoId": "2131592458786287616",
+      "video": "https://video.twimg.com/amplify_video/2131592458786287616/vid/avc1/1248x720/gpBK1I8HYQ6OaJKK.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131592458786287616/img/kEY8cyB5n9OulexJ.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://bubbbly.com/tree-qr",
+      "code": null
+    },
+    {
+      "id": "astra63-2131815679796052441",
+      "source": "https://x.com/prasenx/status/2131815679796052441",
+      "author": "Prasenjit",
+      "handle": "@prasenx",
+      "published": "2026-12-12T18:17:19.000Z",
+      "videoId": "2131814774266892288",
+      "video": "https://video.twimg.com/amplify_video/2131814774266892288/vid/avc1/1280x720/dCKiweLbENxm5pdz.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131814774266892288/img/YCcyCIjUpO-GNZiL.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131793906920738907",
+      "source": "https://x.com/Jaytel/status/2131793906920738907",
+      "author": "Jaytel",
+      "handle": "@Jaytel",
+      "published": "2026-12-12T16:50:48.000Z",
+      "videoId": "2131793141233487873",
+      "video": "https://video.twimg.com/amplify_video/2131793141233487873/vid/avc1/720x1280/6cXwKo3--2x938tW.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131793141233487873/img/ZpT9Y-3KlpbMRQWT.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": false
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131801005784277502",
+      "source": "https://x.com/peach2k2/status/2131801005784277502",
+      "author": "« 2k2 »",
+      "handle": "@peach2k2",
+      "published": "2026-12-12T17:19:01.000Z",
+      "videoId": "2131800861152100352",
+      "video": "https://video.twimg.com/amplify_video/2131800861152100352/vid/avc1/1280x720/KzYtNCSWmCpk0g9h.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131800861152100352/img/qIDk3imAU5nvryrk.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131912233974223012",
+      "source": "https://x.com/cfenghub/status/2131912233974223012",
+      "author": "CF长风",
+      "handle": "@cfenghub",
+      "published": "2026-12-13T00:41:00.000Z",
+      "videoId": "2131786152868786176",
+      "video": "https://video.twimg.com/amplify_video/2131786152868786176/vid/avc1/1280x720/IZpZw69MMVcrJsIS.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131786152868786176/img/H1zzyY2N2zHB-9xV.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131546810984603878",
+      "source": "https://x.com/baran__robin/status/2131546810984603878",
+      "author": "Baran Robin",
+      "handle": "@baran__robin",
+      "published": "2026-12-12T00:28:56.000Z",
+      "videoId": "2131544282443988992",
+      "video": "https://video.twimg.com/amplify_video/2131544282443988992/vid/avc1/1280x720/vn0EvPtwF2nbPTuE.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131544282443988992/img/xtZHfYhs--CMTDQw.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131795643161252294",
+      "source": "https://x.com/theLazyLuigi/status/2131795643161252294",
+      "author": "Lazy Luigi",
+      "handle": "@theLazyLuigi",
+      "published": "2026-12-12T16:57:42.000Z",
+      "videoId": "2131793361056980993",
+      "video": "https://video.twimg.com/amplify_video/2131793361056980993/vid/avc1/1280x720/HSripFV9QQfSTRxd.mp4?tag=14",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131793361056980993/img/oR6GUcKJ9d2xbr8j.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131488533055463558",
+      "source": "https://x.com/Angaisb_/status/2131488533055463558",
+      "author": "Angel 🎄",
+      "handle": "@Angaisb_",
+      "published": "2026-12-11T20:37:22.000Z",
+      "videoId": "2131488419553452032",
+      "video": "https://video.twimg.com/amplify_video/2131488419553452032/vid/avc1/1280x720/EiupaEEwIYAtG97D.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131488419553452032/img/kIS0vNXuqkS3oVCh.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131531270819844483",
+      "source": "https://x.com/hajimetwi3/status/2131531270819844483",
+      "author": "ついはじめ | Hajime Tsui",
+      "handle": "@hajimetwi3",
+      "published": "2026-12-11T23:27:11.000Z",
+      "videoId": "2131530942410014720",
+      "video": "https://video.twimg.com/amplify_video/2131530942410014720/vid/avc1/442x360/WloKygLMRBKsUzTH.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131530942410014720/img/RyAhNVJx6y_fouBl.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": false
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131963981061669166",
+      "source": "https://x.com/khajochi/status/2131963981061669166",
+      "author": "khajochi",
+      "handle": "@khajochi",
+      "published": "2026-12-13T04:06:37.000Z",
+      "videoId": "2131962438090407936",
+      "video": "https://video.twimg.com/amplify_video/2131962438090407936/vid/avc1/720x720/25YEcBShTBRCEEiT.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131962438090407936/img/FrK-ebAQEG9eENv4.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131760690121588854",
+      "source": "https://x.com/Dav_AriC/status/2131760690121588854",
+      "author": "David Arias",
+      "handle": "@Dav_AriC",
+      "published": "2026-12-12T14:38:49.000Z",
+      "videoId": "2131760584286740480",
+      "video": "https://video.twimg.com/amplify_video/2131760584286740480/vid/avc1/1280x720/E0jDbqjAIpryfIDR.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131760584286740480/img/QtX2FU9YBUxIZWv_.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131645663578653095",
+      "source": "https://x.com/ChrisGPT/status/2131645663578653095",
+      "author": "Chris",
+      "handle": "@ChrisGPT",
+      "published": "2026-12-12T07:01:44.000Z",
+      "videoId": "2131644669582782464",
+      "video": "https://video.twimg.com/amplify_video/2131644669582782464/vid/avc1/1280x720/Wei5cUkLeaaV6Z3I.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131644669582782464/img/c77pPVpAtvCdHLCm.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131510792445206581",
+      "source": "https://x.com/imjustnewatai/status/2131510792445206581",
+      "author": "imjustnewatai",
+      "handle": "@imjustnewatai",
+      "published": "2026-12-11T22:05:49.000Z",
+      "videoId": "2131510411820154881",
+      "video": "https://video.twimg.com/amplify_video/2131510411820154881/vid/avc1/1280x720/uddI2gXC9TZMTKHX.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131510411820154881/img/CWl3IsCR-6gAWQ9N.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131491238235025830",
+      "source": "https://x.com/motion_so/status/2131491238235025830",
+      "author": "Motion",
+      "handle": "@motion_so",
+      "published": "2026-12-11T20:48:07.000Z",
+      "videoId": "2131491206672842752",
+      "video": "https://video.twimg.com/amplify_video/2131491206672842752/vid/avc1/1280x720/_xDuoSv4TzKcwb9S.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131491206672842752/img/YMDZxofVKY9ipvUr.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131667717275193793",
+      "source": "https://x.com/sayhi2ai_jp/status/2131667717275193793",
+      "author": "NoLang | 東大発動画生成AI",
+      "handle": "@sayhi2ai_jp",
+      "published": "2026-12-12T08:29:22.000Z",
+      "videoId": "2131667512341479424",
+      "video": "https://video.twimg.com/amplify_video/2131667512341479424/vid/avc1/772x720/ESSr9fqqc8vK9AZ1.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131667512341479424/img/BTPgZZPj9IDKaHvD.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131949310787174677",
+      "source": "https://x.com/k_matsumaru/status/2131949310787174677",
+      "author": "松丸 彗吾(keigo matsumaru)",
+      "handle": "@k_matsumaru",
+      "published": "2026-12-13T03:08:20.000Z",
+      "videoId": "2131943481518211072",
+      "video": "https://video.twimg.com/amplify_video/2131943481518211072/vid/avc1/1280x720/GofWRszRUJWp2nOQ.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131943481518211072/img/RzMzMHRxjxla4iug.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131479019971555620",
+      "source": "https://x.com/gabrielchua/status/2131479019971555620",
+      "author": "Gabriel Chua",
+      "handle": "@gabrielchua",
+      "published": "2026-12-11T19:59:33.000Z",
+      "videoId": "2131478192741580800",
+      "video": "https://video.twimg.com/amplify_video/2131478192741580800/vid/avc1/1280x720/JB3l8PWDmFHcOD4q.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131478192741580800/img/Mwg6cgDStkYfLM1f.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131537806073684464",
+      "source": "https://x.com/dkundel/status/2131537806073684464",
+      "author": "dominik kundel",
+      "handle": "@dkundel",
+      "published": "2026-12-11T23:53:09.000Z",
+      "videoId": "2131537682861879296",
+      "video": "https://video.twimg.com/amplify_video/2131537682861879296/vid/avc1/1718x720/ks-tdwPeQQM_5Tn4.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131537682861879296/img/BXnfhK8tswbDWYcF.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131670599596650608",
+      "source": "https://x.com/Melothemyth777/status/2131670599596650608",
+      "author": "Melothemyth",
+      "handle": "@Melothemyth777",
+      "published": "2026-12-12T08:40:50.000Z",
+      "videoId": "2131670207110217728",
+      "video": "https://video.twimg.com/amplify_video/2131670207110217728/vid/avc1/1280x720/w19IOMAS4KkWYYuR.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131670207110217728/img/D7K3rvPZM5h0lOq2.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131506886113427584",
+      "source": "https://x.com/ForwardEditor/status/2131506886113427584",
+      "author": "Future Brian",
+      "handle": "@ForwardEditor",
+      "published": "2026-12-11T21:50:17.000Z",
+      "videoId": "2131506281412210688",
+      "video": "https://video.twimg.com/amplify_video/2131506281412210688/vid/avc1/1280x720/S6mgBC5XwnSl8x-O.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131506281412210688/img/rWdPLI4Fqe1zgG7K.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131590027503436112",
+      "source": "https://x.com/op7418/status/2131590027503436112",
+      "author": "歸藏(guizang.ai)",
+      "handle": "@op7418",
+      "published": "2026-12-12T03:20:40.000Z",
+      "videoId": "2131589842006069249",
+      "video": "https://video.twimg.com/amplify_video/2131589842006069249/vid/avc1/1280x720/YqM-pLFwUGndrtA_.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131589842006069249/img/xM56XcOwRUxSO_u-.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://guizang-isle.op7418.chatgpt.site",
+      "code": null
+    },
+    {
+      "id": "astra63-2131490871396663501",
+      "source": "https://x.com/RezAIT00/status/2131490871396663501",
+      "author": "Rez",
+      "handle": "@RezAIT00",
+      "published": "2026-12-11T20:46:39.000Z",
+      "videoId": "2131490352137646080",
+      "video": "https://video.twimg.com/amplify_video/2131490352137646080/vid/avc1/1280x720/ZwaSnc_A70fR5qEq.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131490352137646080/img/lGs-sf2kwV26eIiC.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131681890008441060",
+      "source": "https://x.com/maxescu/status/2131681890008441060",
+      "author": "Alex Patrascu",
+      "handle": "@maxescu",
+      "published": "2026-12-12T09:25:41.000Z",
+      "videoId": "2131681493512564736",
+      "video": "https://video.twimg.com/amplify_video/2131681493512564736/vid/avc1/1280x720/IilH9lsM0U_5YgVQ.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131681493512564736/img/6EA_X_-41rLM3kyX.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131534226776285560",
+      "source": "https://x.com/ViktorKav/status/2131534226776285560",
+      "author": "Victor Cavalcante",
+      "handle": "@ViktorKav",
+      "published": "2026-12-11T23:38:56.000Z",
+      "videoId": "2131533778568810496",
+      "video": "https://video.twimg.com/amplify_video/2131533778568810496/vid/avc1/1280x720/9kmAAC-Uw7m2emUH.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/media/HZS68JdW8AA2HUp.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131953259095204072",
+      "source": "https://x.com/SuguruKun_ai/status/2131953259095204072",
+      "author": "すぐる | ChatGPTガチ勢 𝕏",
+      "handle": "@SuguruKun_ai",
+      "published": "2026-12-13T03:24:01.000Z",
+      "videoId": "2131953215507927041",
+      "video": "https://video.twimg.com/amplify_video/2131953215507927041/vid/avc1/1280x720/JZ2UCrOzvpny3xcp.mp4?tag=16",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131953215507927041/img/BcopvcAuiC-Wjs-5.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131519395314925694",
+      "source": "https://x.com/j4kcdq/status/2131519395314925694",
+      "author": "Dzy",
+      "handle": "@j4kcdq",
+      "published": "2026-12-11T22:40:00.000Z",
+      "videoId": "2131507674412142592",
+      "video": "https://video.twimg.com/amplify_video/2131507674412142592/vid/avc1/1280x720/Z3SGvgxcDUzVGzUO.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131507674412142592/img/e0kC2RFbm10HNOJD.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2132077646934888751",
+      "source": "https://x.com/op7418/status/2132077646934888751",
+      "author": "歸藏(guizang.ai)",
+      "handle": "@op7418",
+      "published": "2026-12-13T11:38:17.000Z",
+      "videoId": "2132077094800859136",
+      "video": "https://video.twimg.com/amplify_video/2132077094800859136/vid/avc1/1280x720/oc1LntOmSoBXrH2b.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2132077094800859136/img/ZtuP2EmbaA0MlGJB.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://changfeng-guizang.op7418.chatgpt.site",
+      "code": null
+    },
+    {
+      "id": "astra63-2131972126441959773",
+      "source": "https://x.com/jaredpalmer/status/2131972126441959773",
+      "author": "Jared Palmer",
+      "handle": "@jaredpalmer",
+      "published": "2026-12-13T04:38:59.000Z",
+      "videoId": "2131971816109625344",
+      "video": "https://video.twimg.com/amplify_video/2131971816109625344/vid/avc1/1240x720/siqaP-mK6K5fhK1q.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131971816109625344/img/a90ky1zx7DfbmQNR.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131632836381962518",
+      "source": "https://x.com/daradoescode/status/2131632836381962518",
+      "author": "Dara A.",
+      "handle": "@daradoescode",
+      "published": "2026-12-12T06:10:46.000Z",
+      "videoId": "2131632034044928000",
+      "video": "https://video.twimg.com/amplify_video/2131632034044928000/vid/avc1/1280x720/6xhNwtFUHSrdVaMb.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131632034044928000/img/_rzxgLWmjku3NAx7.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131879416968212689",
+      "source": "https://x.com/IronSteveZhou/status/2131879416968212689",
+      "author": "Yang Zhou",
+      "handle": "@IronSteveZhou",
+      "published": "2026-12-12T22:30:36.000Z",
+      "videoId": "2131878627176529920",
+      "video": "https://video.twimg.com/amplify_video/2131878627176529920/vid/avc1/1280x720/gFuGxFjYPAaO_iBV.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131878627176529920/img/jalqxz_9x683z0kI.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131909617349480880",
+      "source": "https://x.com/dotey/status/2131909617349480880",
+      "author": "宝玉",
+      "handle": "@dotey",
+      "published": "2026-12-13T00:30:36.000Z",
+      "videoId": "2131908161095221248",
+      "video": "https://video.twimg.com/amplify_video/2131908161095221248/vid/avc1/1280x720/CoRxmr7IpFqVIfke.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131908161095221248/img/DGULLSZSgOXhu3zp.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://jimliu.github.io/taohuayuan/",
+      "code": "https://github.com/JimLiu/taohuayuan"
+    },
+    {
+      "id": "astra63-2131840301811548196",
+      "source": "https://x.com/amirhossein693/status/2131840301811548196",
+      "author": "Amirhossein ☕",
+      "handle": "@amirhossein693",
+      "published": "2026-12-12T19:55:10.000Z",
+      "videoId": "2131839753582518273",
+      "video": "https://video.twimg.com/amplify_video/2131839753582518273/vid/avc1/1280x720/KOEFZuio2K05Eq6t.mp4?tag=14",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131839753582518273/img/MIcCTcTfpVdqLVsU.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131749091768189081",
+      "source": "https://x.com/ali_nojoumi/status/2131749091768189081",
+      "author": "Ali Nojoumi 🤖",
+      "handle": "@ali_nojoumi",
+      "published": "2026-12-12T13:52:44.000Z",
+      "videoId": "2131745669085827072",
+      "video": "https://video.twimg.com/amplify_video/2131745669085827072/vid/avc1/1512x720/p30tiGJveAq94jCI.mp4?tag=14",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131745669085827072/img/jd-6__m40G1hwz7K.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131953317786083708",
+      "source": "https://x.com/ryolu_/status/2131953317786083708",
+      "author": "Ryo Lu",
+      "handle": "@ryolu_",
+      "published": "2026-12-13T03:24:15.000Z",
+      "videoId": "2131952472952655872",
+      "video": "https://video.twimg.com/amplify_video/2131952472952655872/vid/avc1/1280x720/2yicfJoGv4C1bF1u.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131952472952655872/img/2IVt34qVg7etTj3u.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://lake.ryo.lu",
+      "code": null
+    },
+    {
+      "id": "astra63-2131894276992971261",
+      "source": "https://x.com/IsaacSin12/status/2131894276992971261",
+      "author": "Isaac Sin",
+      "handle": "@IsaacSin12",
+      "published": "2026-12-12T23:29:38.000Z",
+      "videoId": "2131681559770284032",
+      "video": "https://video.twimg.com/amplify_video/2131681559770284032/vid/avc1/1280x720/gDcO5Lqj8z5egVa-.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131681559770284032/img/px9bnJqca0yIW3iv.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131625330167402954",
+      "source": "https://x.com/BlendiByl/status/2131625330167402954",
+      "author": "Blendi",
+      "handle": "@BlendiByl",
+      "published": "2026-12-12T05:40:57.000Z",
+      "videoId": "2131623495079792640",
+      "video": "https://video.twimg.com/amplify_video/2131623495079792640/vid/avc1/1280x720/nkzJaxcYrh_jyCD9.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131623495079792640/img/v01LVeeQWTeRAcKo.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://patch.gg/blendi/the-wandering-house",
+      "code": null
+    },
+    {
+      "id": "astra63-2131498828822085869",
+      "source": "https://x.com/lanshu/status/2131498828822085869",
+      "author": "岚叔",
+      "handle": "@lanshu",
+      "published": "2026-12-11T21:18:16.000Z",
+      "videoId": "2131497478210084864",
+      "video": "https://video.twimg.com/amplify_video/2131497478210084864/vid/avc1/1728x720/eJDYBdyqJaKs2A4i.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131497478210084864/img/bh4PEpSVqQeDKq3o.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131902869825888407",
+      "source": "https://x.com/mizugame_22/status/2131902869825888407",
+      "author": "MizuGame｜無駄にガチなAI使い",
+      "handle": "@mizugame_22",
+      "published": "2026-12-13T00:03:47.000Z",
+      "videoId": "2131900784879296512",
+      "video": "https://video.twimg.com/amplify_video/2131900784879296512/vid/avc1/1280x720/UCCl2OCyWnuWvaVK.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131900784879296512/img/3WecHiSYIYO5ELnF.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2132140748183109859",
+      "source": "https://x.com/victornunez/status/2132140748183109859",
+      "author": "Victor E. Nunez",
+      "handle": "@victornunez",
+      "published": "2026-12-13T15:49:02.000Z",
+      "videoId": "2132132104230027265",
+      "video": "https://video.twimg.com/amplify_video/2132132104230027265/vid/avc1/1280x720/a2jrKt4vBanjjykM.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2132132104230027265/img/UlKtixFAssn5WEp8.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131735149650043323",
+      "source": "https://x.com/Av1dlive/status/2131735149650043323",
+      "author": "Avid",
+      "handle": "@Av1dlive",
+      "published": "2026-12-12T12:57:20.000Z",
+      "videoId": "2131735071073927168",
+      "video": "https://video.twimg.com/amplify_video/2131735071073927168/vid/avc1/1280x720/q5YIzIhGwirB-1b-.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131735071073927168/img/zTSTAsX_yhfSZYJk.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131582293676335490",
+      "source": "https://x.com/ashebytes/status/2131582293676335490",
+      "author": "ashe",
+      "handle": "@ashebytes",
+      "published": "2026-12-12T02:49:56.000Z",
+      "videoId": "2131581846810959872",
+      "video": "https://video.twimg.com/amplify_video/2131581846810959872/vid/avc1/1280x720/RIj8W8r5OR34ZHKz.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131581846810959872/img/4TuRzsmqs9GtaxLK.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131550554119655506",
+      "source": "https://x.com/maxifirtman/status/2131550554119655506",
+      "author": "Maximiliano Firtman",
+      "handle": "@maxifirtman",
+      "published": "2026-12-12T00:43:49.000Z",
+      "videoId": "2131549559415357441",
+      "video": "https://video.twimg.com/amplify_video/2131549559415357441/vid/avc1/1280x720/IewltN5AqglE9erS.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131549559415357441/img/ZRhtAWevHQeil_aQ.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://sudestada.firt.chatgpt.site/",
+      "code": null
+    },
+    {
+      "id": "astra63-2132050455282974891",
+      "source": "https://x.com/gofelixpy/status/2132050455282974891",
+      "author": "Felix Yang",
+      "handle": "@gofelixpy",
+      "published": "2026-12-13T09:50:14.000Z",
+      "videoId": "2132041318511861760",
+      "video": "https://video.twimg.com/amplify_video/2132041318511861760/vid/avc1/1280x720/ngG8LmzRRvgGJSdb.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2132041318511861760/img/tkNX_3Z6V65XkjSo.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131779023445594551",
+      "source": "https://x.com/Curr_Robotics/status/2131779023445594551",
+      "author": "Current Robotics",
+      "handle": "@Curr_Robotics",
+      "published": "2026-12-12T15:51:40.000Z",
+      "videoId": "2131775826656145408",
+      "video": "https://video.twimg.com/amplify_video/2131775826656145408/vid/avc1/1280x720/e1LDIMqJhNe_QMpZ.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131775826656145408/img/16fceU8pGl58KDqc.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": false
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131719671632306414",
+      "source": "https://x.com/bella_artur/status/2131719671632306414",
+      "author": "arthur",
+      "handle": "@bella_artur",
+      "published": "2026-12-12T11:55:49.000Z",
+      "videoId": "2131719543563137024",
+      "video": "https://video.twimg.com/amplify_video/2131719543563137024/vid/avc1/1280x720/tDfo_OxWDgUdnbYy.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131719543563137024/img/VitzQOX2C9AradYQ.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://1956.litbase.hu",
+      "code": null
+    },
+    {
+      "id": "astra63-2131494081184567652",
+      "source": "https://x.com/UFO2002616/status/2131494081184567652",
+      "author": "Heithon",
+      "handle": "@UFO2002616",
+      "published": "2026-12-11T20:59:24.000Z",
+      "videoId": "2131494024603484160",
+      "video": "https://video.twimg.com/amplify_video/2131494024603484160/vid/avc1/1280x720/yg9gCZLFmlSaUay3.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131494024603484160/img/fS-u7B7DEpodKetq.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131683537866600706",
+      "source": "https://x.com/irinatoxi/status/2131683537866600706",
+      "author": "Rina",
+      "handle": "@irinatoxi",
+      "published": "2026-12-12T09:32:14.000Z",
+      "videoId": "2131681550391504897",
+      "video": "https://video.twimg.com/amplify_video/2131681550391504897/vid/avc1/1434x720/VR53shQv4UFt1IXw.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131681550391504897/img/TSbcLL8X3w_Oqmt4.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2132097846560043236",
+      "source": "https://x.com/itsvladmarian/status/2132097846560043236",
+      "author": "Vlad Marian",
+      "handle": "@itsvladmarian",
+      "published": "2026-12-13T12:58:33.000Z",
+      "videoId": "2132097756579647488",
+      "video": "https://video.twimg.com/amplify_video/2132097756579647488/vid/avc1/1280x720/sGj0kA9BTYWTV12f.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2132097756579647488/img/ncoiuGJEAiY_4U8D.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": false
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131909783947280497",
+      "source": "https://x.com/IMAX_cinema/status/2131909783947280497",
+      "author": "えりんこIMAX",
+      "handle": "@IMAX_cinema",
+      "published": "2026-12-13T00:31:16.000Z",
+      "videoId": "2131908736780529664",
+      "video": "https://video.twimg.com/amplify_video/2131908736780529664/vid/avc1/720x1278/-lxQgJyF9bU-smyF.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131908736780529664/img/9LhmhscGimGpWGgr.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://imax-seat-view-jp.spicyadage9.chatgpt.site/",
+      "code": null
+    },
+    {
+      "id": "astra63-2131707659145658774",
+      "source": "https://x.com/uncle_render/status/2131707659145658774",
+      "author": "AIパースおじさん｜建築提案×生成AI",
+      "handle": "@uncle_render",
+      "published": "2026-12-12T11:08:05.000Z",
+      "videoId": "2131707580053696513",
+      "video": "https://video.twimg.com/amplify_video/2131707580053696513/vid/avc1/1280x720/c3tkN9SUHq_rxCFg.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131707580053696513/img/Ramlfjhs6_ed3NMh.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": false
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "astra63-2131654491942613281",
+      "source": "https://x.com/thorstenball/status/2131654491942613281",
+      "author": "Thorsten Ball",
+      "handle": "@thorstenball",
+      "published": "2026-12-12T07:36:49.000Z",
+      "videoId": "2131654398933889024",
+      "video": "https://video.twimg.com/amplify_video/2131654398933889024/vid/avc1/966x720/yxjFznCUq04Jcq6o.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131654398933889024/img/5nu6sGmjCl3d72Qm.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": false
+      },
+      "demo": null,
+      "code": null
+    }
+  ]
+}

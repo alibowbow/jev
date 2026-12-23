@@ -2,14 +2,14 @@
 (() => {
   'use strict';
   const $ = id => document.getElementById(id);
-  const data = window.DECISIONS_ATLAS || window.FABLE55_ATLAS || window.ARGON_HTML_ATLAS || window.ARGON_ATLAS || window.SONNET_HTML_ATLAS || window.SONNET_ATLAS || window.FABLE_ATLAS || window.ASTRA_HTML_ATLAS || window.OPUS_HTML_ATLAS || window.ASTRA_ATLAS || window.OPUS_ATLAS || window.JEV_ATLAS;
+  const data = window.RELEASE_ATLAS || window.DECISIONS_ATLAS || window.FABLE55_ATLAS || window.ARGON_HTML_ATLAS || window.ARGON_ATLAS || window.SONNET_HTML_ATLAS || window.SONNET_ATLAS || window.FABLE_ATLAS || window.ASTRA_HTML_ATLAS || window.OPUS_HTML_ATLAS || window.ASTRA_ATLAS || window.OPUS_ATLAS || window.JEV_ATLAS;
   if (!data) {
     $('cards').textContent = '목록을 불러오지 못했습니다. 페이지를 새로고침해 주세요.';
     return;
   }
   const htmlCollection = data.kind === 'html-collection';
   const sonnetCollection = Boolean(window.SONNET_ATLAS || window.SONNET_HTML_ATLAS);
-  const evidenceCollection = sonnetCollection || Boolean(window.DECISIONS_ATLAS || window.ARGON_ATLAS || window.ARGON_HTML_ATLAS || window.FABLE55_ATLAS);
+  const evidenceCollection = sonnetCollection || Boolean(window.RELEASE_ATLAS || window.DECISIONS_ATLAS || window.ARGON_ATLAS || window.ARGON_HTML_ATLAS || window.FABLE55_ATLAS);
   const originNames = { 'official-use': 'OpenAI 내부 활용', recipe: '공개 예제·설계', community: '커뮤니티 제작·테스트', 'official-demo': '공식 데모', 'partner-report': '파트너 자체평가', 'creator-collection': '제작자 HTML 작품' };
 
   function element(tag, className, text) {
@@ -328,7 +328,7 @@
     $('retry-player').hidden = false;
   }
   function mediaUrl(c) {
-    if (window.OPUS_ATLAS || window.ASTRA_ATLAS || window.SONNET_ATLAS || window.ARGON_ATLAS || window.FABLE55_ATLAS) {
+    if (window.RELEASE_ATLAS || window.OPUS_ATLAS || window.ASTRA_ATLAS || window.SONNET_ATLAS || window.ARGON_ATLAS || window.FABLE55_ATLAS) {
       const value = safeUrl(c.media.url, window.OPUS_ATLAS ? ['ohmyopus.com', 'video.twimg.com'] : ['video.twimg.com']);
       if (!value || c.media.type !== 'mp4') return null;
       const url = new URL(value);

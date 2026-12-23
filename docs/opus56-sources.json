@@ -1,0 +1,1502 @@
+{
+  "reviewedAtUTC": "2026-12-23",
+  "released": "2026-12-21",
+  "announcement": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+  "discovery": [
+    "https://github.com/fengyiqicoder/awesome-opus-5.6",
+    "https://github.com/cheercheung/awesome-opus-5-6-video-and-3d-games"
+  ],
+  "checks": {
+    "workflowsReproduced": false
+  },
+  "cases": [
+    {
+      "id": "opus56-2135303038168686971",
+      "source": "https://x.com/Avenoxai/status/2135303038168686971",
+      "author": "Avenox",
+      "handle": "@Avenoxai",
+      "published": "2026-12-22T09:14:50.000Z",
+      "videoId": "2135302798078312448",
+      "video": "https://video.twimg.com/amplify_video/2135302798078312448/vid/avc1/1280x720/P8-UgeO7tj2XQrr4.mp4?tag=16",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135302798078312448/img/lqFU5iM08lO8KgH9.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "opus56-2135147978532737435",
+      "source": "https://x.com/anmoltukrel/status/2135147978532737435",
+      "author": "Anmol Tukrel",
+      "handle": "@anmoltukrel",
+      "published": "2026-12-21T22:58:41.000Z",
+      "videoId": "2135131839073280000",
+      "video": "https://video.twimg.com/amplify_video/2135131839073280000/vid/avc1/1280x720/jBGO4pE5LSgns6Eu.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135131839073280000/img/sGPVVIlaWjJhkxY3.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://bikearoundnyc.com",
+      "code": null
+    },
+    {
+      "id": "opus56-2135137966590984366",
+      "source": "https://x.com/Leo_Elory/status/2135137966590984366",
+      "author": "Leo",
+      "handle": "@Leo_Elory",
+      "published": "2026-12-21T22:18:54.000Z",
+      "videoId": "2135137785073762304",
+      "video": "https://video.twimg.com/amplify_video/2135137785073762304/vid/avc1/1280x720/p9tOUtn2njJOhHk6.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135137785073762304/img/qgbRIA9u_T3FBZfU.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "opus56-2135146928929456352",
+      "source": "https://x.com/EmperorYTA/status/2135146928929456352",
+      "author": "Emperor | YTA",
+      "handle": "@EmperorYTA",
+      "published": "2026-12-21T22:54:31.000Z",
+      "videoId": "2135146230996983809",
+      "video": "https://video.twimg.com/amplify_video/2135146230996983809/vid/avc1/1280x720/6KptN-BFvYIRWja8.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135146230996983809/img/WczCH48Kk4h3Ps3q.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "opus56-2135097194029949001",
+      "source": "https://x.com/claudeai/status/2135097194029949001",
+      "author": "Claude",
+      "handle": "@claudeai",
+      "published": "2026-12-21T19:36:53.000Z",
+      "videoId": "2135085877286113280",
+      "video": "https://video.twimg.com/amplify_video/2135085877286113280/vid/avc1/1280x720/vbXWO4UqmkDF9RLt.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135085877286113280/img/fqT8jkktIHh0ou78.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "opus56-2135115179168072052",
+      "source": "https://x.com/alexalbert__/status/2135115179168072052",
+      "author": "Alex Albert",
+      "handle": "@alexalbert__",
+      "published": "2026-12-21T20:48:21.000Z",
+      "videoId": "2135105535305523200",
+      "video": "https://video.twimg.com/amplify_video/2135105535305523200/vid/avc1/1280x720/QeUcEHTdYao_eBaK.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135105535305523200/img/AJ4bSdBQu1zDJvat.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "opus56-2135145195868155910",
+      "source": "https://x.com/claudeai/status/2135145195868155910",
+      "author": "Claude",
+      "handle": "@claudeai",
+      "published": "2026-12-21T22:47:38.000Z",
+      "videoId": "2135138726548250624",
+      "video": "https://video.twimg.com/amplify_video/2135138726548250624/vid/avc1/1280x720/7ujfbTjcVYOIXnpN.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135138726548250624/img/c5WLf-UrLq1sbsWw.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "opus56-2135352552531108343",
+      "source": "https://x.com/DanielZambrini/status/2135352552531108343",
+      "author": "Daniel Zambrini",
+      "handle": "@DanielZambrini",
+      "published": "2026-12-22T12:31:36.000Z",
+      "videoId": "2135351839147118593",
+      "video": "https://video.twimg.com/amplify_video/2135351839147118593/vid/avc1/1280x720/DV_RWQUymuqaglZL.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135351839147118593/img/avkfHjvqQn1y53n_.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": "https://github.com/Zambrini/squirrel-view-opus-5-6"
+    },
+    {
+      "id": "opus56-2135153900714160129",
+      "source": "https://x.com/AmirMushich/status/2135153900714160129",
+      "author": "AmirMušić",
+      "handle": "@AmirMushich",
+      "published": "2026-12-21T23:22:13.000Z",
+      "videoId": "2135151665858723840",
+      "video": "https://video.twimg.com/amplify_video/2135151665858723840/vid/avc1/1280x720/GaKfNCOgkFUPUXNo.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135151665858723840/img/Zmrk8x1FKrvx4aX6.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": false
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "opus56-2135134883110584674",
+      "source": "https://x.com/cammakingminds/status/2135134883110584674",
+      "author": "Lucid™",
+      "handle": "@cammakingminds",
+      "published": "2026-12-21T22:06:39.000Z",
+      "videoId": "2135134322726506496",
+      "video": "https://video.twimg.com/amplify_video/2135134322726506496/vid/avc1/1280x720/i0zqqUaxxNNzMx1U.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135134322726506496/img/5LqL-dBl8AH870QE.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "opus56-2135100311656366451",
+      "source": "https://x.com/theo/status/2135100311656366451",
+      "author": "Theo - t3.gg",
+      "handle": "@theo",
+      "published": "2026-12-21T19:49:17.000Z",
+      "videoId": "2135099990125191168",
+      "video": "https://video.twimg.com/amplify_video/2135099990125191168/vid/avc1/1280x720/SHMPANEaysEsKML6.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135099990125191168/img/K8KMRu0q4eLh1D_Y.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://games.tslop.org/slopwater-opus/",
+      "code": null
+    },
+    {
+      "id": "opus56-2135104418165211159",
+      "source": "https://x.com/felixrieseberg/status/2135104418165211159",
+      "author": "Felix Rieseberg",
+      "handle": "@felixrieseberg",
+      "published": "2026-12-21T20:05:36.000Z",
+      "videoId": "2135101026130685952",
+      "video": "https://video.twimg.com/amplify_video/2135101026130685952/vid/avc1/1280x720/IB-nnMpJLVT6YDu0.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135101026130685952/img/LT-05zBRgQtU6yyU.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://ruhrside.com",
+      "code": null
+    },
+    {
+      "id": "opus56-2135226062032498837",
+      "source": "https://x.com/Avenoxai/status/2135226062032498837",
+      "author": "Avenox",
+      "handle": "@Avenoxai",
+      "published": "2026-12-22T04:08:58.000Z",
+      "videoId": "2135225323851579392",
+      "video": "https://video.twimg.com/amplify_video/2135225323851579392/vid/avc1/1280x720/iP3wlTVY5KpwT9KQ.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135225323851579392/img/l8briO39y-4Trief.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": "https://github.com/avenoxai/kayip-adam"
+    },
+    {
+      "id": "opus56-2135116148907888835",
+      "source": "https://x.com/edwinarbus/status/2135116148907888835",
+      "author": "edwin",
+      "handle": "@edwinarbus",
+      "published": "2026-12-21T20:52:13.000Z",
+      "videoId": "2135109977450950656",
+      "video": "https://video.twimg.com/amplify_video/2135109977450950656/vid/avc1/900x720/W4k_R3wJUlSs_00y.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135109977450950656/img/Sb3pjEzsLIJLwWtT.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "opus56-2135110849840972190",
+      "source": "https://x.com/DaLucasGonzalez/status/2135110849840972190",
+      "author": "lucas g",
+      "handle": "@DaLucasGonzalez",
+      "published": "2026-12-21T20:31:09.000Z",
+      "videoId": "2135109916662616064",
+      "video": "https://video.twimg.com/amplify_video/2135109916662616064/vid/avc1/1280x720/LbLOz6LMgmNtoo68.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135109916662616064/img/Arx5z1_bwQWqq6c5.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "opus56-2135155048070230497",
+      "source": "https://x.com/higgsfield_ai/status/2135155048070230497",
+      "author": "Higgsfield AI 🧩",
+      "handle": "@higgsfield_ai",
+      "published": "2026-12-21T23:26:47.000Z",
+      "videoId": "2135154903882596352",
+      "video": "https://video.twimg.com/amplify_video/2135154903882596352/vid/avc1/1280x720/shE-Fj7k5dzEa0D4.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135154903882596352/img/dIdRxeuEEEqmdbFd.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "opus56-2135105319038865833",
+      "source": "https://x.com/ForwardEditor/status/2135105319038865833",
+      "author": "Future Brian",
+      "handle": "@ForwardEditor",
+      "published": "2026-12-21T20:09:11.000Z",
+      "videoId": "2135105293155549185",
+      "video": "https://video.twimg.com/amplify_video/2135105293155549185/vid/avc1/854x480/4R4d4qi00E7Qgr-_.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135105293155549185/img/bqzLlnzz7J_Szizm.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "opus56-2135147743366857013",
+      "source": "https://x.com/jaimintf/status/2135147743366857013",
+      "author": "jaimin",
+      "handle": "@jaimintf",
+      "published": "2026-12-21T22:57:45.000Z",
+      "videoId": "2135147642653216768",
+      "video": "https://video.twimg.com/amplify_video/2135147642653216768/vid/avc1/1080x720/iqdxMHLxOSPQTaIV.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135147642653216768/img/K1mv_53L8f-FHS6A.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": false
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "opus56-2135294806850961468",
+      "source": "https://x.com/MrAndy/status/2135294806850961468",
+      "author": "ɅNDY",
+      "handle": "@MrAndy",
+      "published": "2026-12-22T08:42:08.000Z",
+      "videoId": "2135294561127710720",
+      "video": "https://video.twimg.com/amplify_video/2135294561127710720/vid/avc1/1490x720/61FFdnxBVnaiBFeo.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135294561127710720/img/oQRugaApW_R03PAF.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "opus56-2135110195638628677",
+      "source": "https://x.com/maxleiter/status/2135110195638628677",
+      "author": "Max Leiter",
+      "handle": "@maxleiter",
+      "published": "2026-12-21T20:28:33.000Z",
+      "videoId": "2135110170250477568",
+      "video": "https://video.twimg.com/amplify_video/2135110170250477568/vid/avc1/720x720/RO2pYuUlV1w70Z4G.mp4?tag=14",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135110170250477568/img/Pa032ERwqFY-OrcM.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://claude.ai/artifact/RcbnU7bwzvEfy3DLerYxSz?sk=kQ7u0Ou0XD5TywQZg23w_A",
+      "code": null
+    },
+    {
+      "id": "opus56-2135183081891836262",
+      "source": "https://x.com/maymunakli/status/2135183081891836262",
+      "author": "Maymun Aklı",
+      "handle": "@maymunakli",
+      "published": "2026-12-22T01:18:11.000Z",
+      "videoId": "2135182308197969920",
+      "video": "https://video.twimg.com/amplify_video/2135182308197969920/vid/avc1/1280x720/5qwDuStWqXJyLNbT.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135182308197969920/img/di7suvf3RiX7pxHR.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "opus56-2135379666839933154",
+      "source": "https://x.com/RezAIT00/status/2135379666839933154",
+      "author": "Rez",
+      "handle": "@RezAIT00",
+      "published": "2026-12-22T14:19:20.000Z",
+      "videoId": "2135378387300499456",
+      "video": "https://video.twimg.com/amplify_video/2135378387300499456/vid/avc1/1280x720/Zi9FgNqyhtWJnk5N.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135378387300499456/img/k43YJ6DiDemaN7oE.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": "https://github.com/RezAIT00/agent-demos/tree/main/prompts/backyard-pov"
+    },
+    {
+      "id": "opus56-2135141830748676309",
+      "source": "https://x.com/dottermon/status/2135141830748676309",
+      "author": "dotta ✦",
+      "handle": "@dottermon",
+      "published": "2026-12-21T22:34:16.000Z",
+      "videoId": "2135140891056578560",
+      "video": "https://video.twimg.com/amplify_video/2135140891056578560/vid/avc1/1280x720/bIbZrwdP_teLUooX.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135140891056578560/img/LeTve-89BDGbRawQ.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "opus56-2135155592172052950",
+      "source": "https://x.com/adilinthewild/status/2135155592172052950",
+      "author": "Adil Alimzhanov",
+      "handle": "@adilinthewild",
+      "published": "2026-12-21T23:28:57.000Z",
+      "videoId": "2135155460542230528",
+      "video": "https://video.twimg.com/amplify_video/2135155460542230528/vid/avc1/1280x720/NPZi4P27OcDmw-MC.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135155460542230528/img/ldLauEj4jj_ey4Ze.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "opus56-2135188099550601454",
+      "source": "https://x.com/loktar00/status/2135188099550601454",
+      "author": "Loktar 🇺🇸",
+      "handle": "@loktar00",
+      "published": "2026-12-22T01:38:07.000Z",
+      "videoId": "2135187497294401537",
+      "video": "https://video.twimg.com/amplify_video/2135187497294401537/vid/avc1/1280x720/sq4EUr-Sn9Bpi8ub.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135187497294401537/img/9hC3VS2G8fG_5F-S.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://loktar00.github.io/llm-test-pages/iso-dungeon-opus56/",
+      "code": null
+    },
+    {
+      "id": "opus56-2135125370705944919",
+      "source": "https://x.com/lenny_enderle/status/2135125370705944919",
+      "author": "Lenny Enderle",
+      "handle": "@lenny_enderle",
+      "published": "2026-12-21T21:28:51.000Z",
+      "videoId": "2135125235661692928",
+      "video": "https://video.twimg.com/amplify_video/2135125235661692928/vid/avc1/1280x720/AnaF4rqpf_Jx0gSQ.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135125235661692928/img/NpVHAStcSoXOH7ex.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "opus56-2135112396972949754",
+      "source": "https://x.com/camperaigg/status/2135112396972949754",
+      "author": "camper 🦎🎣",
+      "handle": "@camperaigg",
+      "published": "2026-12-21T20:37:18.000Z",
+      "videoId": "2135111868490641408",
+      "video": "https://video.twimg.com/amplify_video/2135111868490641408/vid/avc1/1280x720/ptFIb5WaDiQZNomG.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135111868490641408/img/8Dye_6ykBIGxuI7-.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "opus56-2135251978267840560",
+      "source": "https://x.com/danluu/status/2135251978267840560",
+      "author": "Dan Luu",
+      "handle": "@danluu",
+      "published": "2026-12-22T05:51:57.000Z",
+      "videoId": "2135251463161122816",
+      "video": "https://video.twimg.com/amplify_video/2135251463161122816/vid/avc1/1280x720/oUygKO3M8npmrinP.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135251463161122816/img/qBmrWnn2WSb6b1Vi.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://danluu.com/game/vancouver/",
+      "code": null
+    },
+    {
+      "id": "opus56-2135475420976050569",
+      "source": "https://x.com/suraj3/status/2135475420976050569",
+      "author": "suraj",
+      "handle": "@suraj3",
+      "published": "2026-12-22T20:39:50.000Z",
+      "videoId": "2135474844342906880",
+      "video": "https://video.twimg.com/amplify_video/2135474844342906880/vid/avc1/1280x720/WH9MbnyYZqgymIH1.mp4?tag=14",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135474844342906880/img/ptUyEXTM9Mzy-OTh.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://lateforclassgame.com",
+      "code": null
+    },
+    {
+      "id": "opus56-2135294326783807689",
+      "source": "https://x.com/ekremdesign/status/2135294326783807689",
+      "author": "Ekrem",
+      "handle": "@ekremdesign",
+      "published": "2026-12-22T08:40:14.000Z",
+      "videoId": "2135293117968347136",
+      "video": "https://video.twimg.com/amplify_video/2135293117968347136/vid/avc1/1280x720/tOs51xcrpiGL_ixQ.mp4?tag=14",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135293117968347136/img/vuCvwUi6-_7wb-Rg.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "opus56-2135111025188065743",
+      "source": "https://x.com/dummerspast39/status/2135111025188065743",
+      "author": "Binkg",
+      "handle": "@dummerspast39",
+      "published": "2026-12-21T20:31:51.000Z",
+      "videoId": "2135110667371773952",
+      "video": "https://video.twimg.com/amplify_video/2135110667371773952/vid/avc1/1280x720/F3aGu8tlggf9twLH.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135110667371773952/img/WBTUbnfLEjafSwAl.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://claude.ai/artifact/BTZFEzbxvXG497n3DkDDu2",
+      "code": null
+    },
+    {
+      "id": "opus56-2135151626411536883",
+      "source": "https://x.com/higgsfield_ai/status/2135151626411536883",
+      "author": "Higgsfield AI 🧩",
+      "handle": "@higgsfield_ai",
+      "published": "2026-12-21T23:13:11.000Z",
+      "videoId": "2135150891506565120",
+      "video": "https://video.twimg.com/amplify_video/2135150891506565120/vid/avc1/1280x720/8PKumo0p8uMjO53-.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135150891506565120/img/psdSiE7dvelirwHX.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "opus56-2135145770320048140",
+      "source": "https://x.com/madmadhere/status/2135145770320048140",
+      "author": "Madi ✦",
+      "handle": "@madmadhere",
+      "published": "2026-12-21T22:49:55.000Z",
+      "videoId": "2135145629395640320",
+      "video": "https://video.twimg.com/amplify_video/2135145629395640320/vid/avc1/1280x720/fgapMlrAqNCSdm2E.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135145629395640320/img/mnuxB4b1kw9emeMS.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "opus56-2135157348918603994",
+      "source": "https://x.com/nayuengin/status/2135157348918603994",
+      "author": "なゆえんじん",
+      "handle": "@nayuengin",
+      "published": "2026-12-21T23:35:55.000Z",
+      "videoId": "2135157181825851392",
+      "video": "https://video.twimg.com/amplify_video/2135157181825851392/vid/avc1/1280x720/LMRVGKhIMLetjWlL.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135157181825851392/img/CbgKPy38VpuLTjJM.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "opus56-2135418218961354909",
+      "source": "https://x.com/bijanbowen/status/2135418218961354909",
+      "author": "BijanBowen",
+      "handle": "@bijanbowen",
+      "published": "2026-12-22T16:52:32.000Z",
+      "videoId": "2135416460218421248",
+      "video": "https://video.twimg.com/amplify_video/2135416460218421248/vid/avc1/1280x720/ugpA-_3CbZ1og8tm.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135416460218421248/img/SYiRcuuP1ZEtFAAp.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "opus56-2135149310849540229",
+      "source": "https://x.com/CuiMao/status/2135149310849540229",
+      "author": "CuiMao",
+      "handle": "@CuiMao",
+      "published": "2026-12-21T23:03:59.000Z",
+      "videoId": "2135147377824862208",
+      "video": "https://video.twimg.com/amplify_video/2135147377824862208/vid/avc1/1280x720/96g1ZO0rGzFXx8cB.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/media/HaGSgh3b0AAdFCL.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "opus56-2135147331595248015",
+      "source": "https://x.com/higgsfield_ai/status/2135147331595248015",
+      "author": "Higgsfield AI 🧩",
+      "handle": "@higgsfield_ai",
+      "published": "2026-12-21T22:56:07.000Z",
+      "videoId": "2135146912684937216",
+      "video": "https://video.twimg.com/amplify_video/2135146912684937216/vid/avc1/1280x720/73rScHeBfcFmYbyV.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135146912684937216/img/OcefhTW_Xu1w_sEt.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "opus56-2135440855800467541",
+      "source": "https://x.com/kimmonismus/status/2135440855800467541",
+      "author": "Chubby♨️",
+      "handle": "@kimmonismus",
+      "published": "2026-12-22T18:22:29.000Z",
+      "videoId": "2135440675797635072",
+      "video": "https://video.twimg.com/amplify_video/2135440675797635072/vid/avc1/1280x720/zv12s28vj35O-8hy.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135440675797635072/img/UsYLVkE-3-4SrTpx.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "opus56-2135105357316071447",
+      "source": "https://x.com/simonw/status/2135105357316071447",
+      "author": "Simon Willison",
+      "handle": "@simonw",
+      "published": "2026-12-21T20:09:20.000Z",
+      "videoId": "2135105254626861056",
+      "video": "https://video.twimg.com/amplify_video/2135105254626861056/vid/avc1/720x1014/PSr-wzzipF0KQMSt.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135105254626861056/img/f4tverV8uBjvCmJ0.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://static.simonwillison.net/static/2026/sfo-stands-up-opus-5.6/index.html",
+      "code": null
+    },
+    {
+      "id": "opus56-2135307345446178843",
+      "source": "https://x.com/korodesign/status/2135307345446178843",
+      "author": "KORO",
+      "handle": "@korodesign",
+      "published": "2026-12-22T09:31:57.000Z",
+      "videoId": "2135307150054522880",
+      "video": "https://video.twimg.com/amplify_video/2135307150054522880/vid/avc1/1280x720/OavsvnLmZsL3CGqt.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135307150054522880/img/c-P8U_3LOldqANTs.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://shirasagi-kappa.vercel.app/",
+      "code": null
+    },
+    {
+      "id": "opus56-2135099011409629323",
+      "source": "https://x.com/devteamdrew/status/2135099011409629323",
+      "author": "DreW",
+      "handle": "@devteamdrew",
+      "published": "2026-12-21T19:44:07.000Z",
+      "videoId": "2135098154815012864",
+      "video": "https://video.twimg.com/amplify_video/2135098154815012864/vid/avc1/720x960/o4P2YutUezfwvUUI.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/media/HaFlWEcWcAAmqZn.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "opus56-2135140361592770932",
+      "source": "https://x.com/snicklink/status/2135140361592770932",
+      "author": "Snicklink",
+      "handle": "@snicklink",
+      "published": "2026-12-21T22:28:25.000Z",
+      "videoId": "2135139505598259200",
+      "video": "https://video.twimg.com/amplify_video/2135139505598259200/vid/avc1/1280x720/u3dEyARy00vRLfug.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135139505598259200/img/LoVycqAxIBwJOAtp.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "opus56-2135377475085697349",
+      "source": "https://x.com/RyanSael/status/2135377475085697349",
+      "author": "Ryan Sael",
+      "handle": "@RyanSael",
+      "published": "2026-12-22T14:10:38.000Z",
+      "videoId": "2135364571959640064",
+      "video": "https://video.twimg.com/amplify_video/2135364571959640064/vid/avc1/1280x720/Ufka07fHHtxCZWkx.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135364571959640064/img/voluh-ToBOJHN2on.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://sael.net/long-way-down",
+      "code": null
+    },
+    {
+      "id": "opus56-2135207447035854885",
+      "source": "https://x.com/TokenGremlin/status/2135207447035854885",
+      "author": "Token Gremlin",
+      "handle": "@TokenGremlin",
+      "published": "2026-12-22T02:55:00.000Z",
+      "videoId": "2135205470709194752",
+      "video": "https://video.twimg.com/amplify_video/2135205470709194752/vid/avc1/1280x720/qCiW6J_IvMhx-zE3.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135205470709194752/img/y1LBmorc2WNOVy0D.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://opengame.io/g/z7fcke5zr5",
+      "code": null
+    },
+    {
+      "id": "opus56-2135145201278599414",
+      "source": "https://x.com/claudeai/status/2135145201278599414",
+      "author": "Claude",
+      "handle": "@claudeai",
+      "published": "2026-12-21T22:47:39.000Z",
+      "videoId": "2135139179268812800",
+      "video": "https://video.twimg.com/amplify_video/2135139179268812800/vid/avc1/1280x720/e6n20FKGvjJTmtsM.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135139179268812800/img/24bH1TfnP1sJvNCF.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "opus56-2135144344218734999",
+      "source": "https://x.com/DamianoNotes/status/2135144344218734999",
+      "author": "Dam",
+      "handle": "@DamianoNotes",
+      "published": "2026-12-21T22:44:15.000Z",
+      "videoId": "2135144286756704256",
+      "video": "https://video.twimg.com/amplify_video/2135144286756704256/vid/avc1/1280x720/1pYhdvUYcc1z-VUy.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135144286756704256/img/MRJFa9h1nd2wYSHi.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "opus56-2135452156765303118",
+      "source": "https://x.com/emollick/status/2135452156765303118",
+      "author": "Ethan Mollick",
+      "handle": "@emollick",
+      "published": "2026-12-22T19:07:23.000Z",
+      "videoId": "2135452014758789120",
+      "video": "https://video.twimg.com/amplify_video/2135452014758789120/vid/avc1/1280x720/chcxf5KOrWHSJVrB.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135452014758789120/img/O7GLV5LHY59aTnwj.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://jagged-frontier-map.netlify.app",
+      "code": "https://github.com/emollick/onet-tasks"
+    },
+    {
+      "id": "opus56-2135407715656909009",
+      "source": "https://x.com/SnooptyX/status/2135407715656909009",
+      "author": "Maximilian Haskell",
+      "handle": "@SnooptyX",
+      "published": "2026-12-22T16:10:48.000Z",
+      "videoId": "2135407604734349312",
+      "video": "https://video.twimg.com/amplify_video/2135407604734349312/vid/avc1/1280x720/5PwR86hC9K3UeHCZ.mp4?tag=16",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135407604734349312/img/Mu9PD5jHaL_uTYgI.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://playoverdeep.pages.dev",
+      "code": null
+    },
+    {
+      "id": "opus56-2135141507258843486",
+      "source": "https://x.com/pradeepXkapoor/status/2135141507258843486",
+      "author": "Pradeep Kapoor",
+      "handle": "@pradeepXkapoor",
+      "published": "2026-12-21T22:32:58.000Z",
+      "videoId": "2135140661477400576",
+      "video": "https://video.twimg.com/amplify_video/2135140661477400576/vid/avc1/1280x720/UkJgp5vtAA0oqTwr.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135140661477400576/img/4a3CNdyxj2NU0Y7N.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "opus56-2135099327836024869",
+      "source": "https://x.com/emollick/status/2135099327836024869",
+      "author": "Ethan Mollick",
+      "handle": "@emollick",
+      "published": "2026-12-21T19:45:22.000Z",
+      "videoId": "2135098911836516352",
+      "video": "https://video.twimg.com/amplify_video/2135098911836516352/vid/avc1/1280x720/RVbrbTcaGJOKd_iX.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135098911836516352/img/tiT8B_MzhIKs-6sV.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://play-times-table.netlify.app/",
+      "code": null
+    },
+    {
+      "id": "opus56-2135182357816566016",
+      "source": "https://x.com/alexmichael/status/2135182357816566016",
+      "author": "Alex",
+      "handle": "@alexmichael",
+      "published": "2026-12-22T01:15:18.000Z",
+      "videoId": "2135182091063099392",
+      "video": "https://video.twimg.com/amplify_video/2135182091063099392/vid/avc1/1280x720/nznlbzdFKj15aMng.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135182091063099392/img/1CmLdLIX6K6iLu-x.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://rocket.alexmichael.net",
+      "code": null
+    },
+    {
+      "id": "opus56-2135159090829836425",
+      "source": "https://x.com/mindblown_ai/status/2135159090829836425",
+      "author": "Mindblown 🤯",
+      "handle": "@mindblown_ai",
+      "published": "2026-12-21T23:42:51.000Z",
+      "videoId": "2135158415940849664",
+      "video": "https://video.twimg.com/amplify_video/2135158415940849664/vid/avc1/1280x720/HKxLNk_NgyAa1fPh.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135158415940849664/img/OlzYu1DUF_9FHAy4.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://below-the-radar.mindblown.ai",
+      "code": null
+    },
+    {
+      "id": "opus56-2135240118151852128",
+      "source": "https://x.com/TokenGremlin/status/2135240118151852128",
+      "author": "Token Gremlin",
+      "handle": "@TokenGremlin",
+      "published": "2026-12-22T05:04:49.000Z",
+      "videoId": "2135239350027743232",
+      "video": "https://video.twimg.com/amplify_video/2135239350027743232/vid/avc1/1280x720/KrDsmLcCBqlVLKFg.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135239350027743232/img/Gr7CezVHv6MB7aTi.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://opengame.io/g/kmya55wykd",
+      "code": null
+    },
+    {
+      "id": "opus56-2135149047178490347",
+      "source": "https://x.com/ZazaGDev/status/2135149047178490347",
+      "author": "ZazaG Dev",
+      "handle": "@ZazaGDev",
+      "published": "2026-12-21T23:02:56.000Z",
+      "videoId": "2135148891276206080",
+      "video": "https://video.twimg.com/amplify_video/2135148891276206080/vid/avc1/1280x720/u95WY3ogzTZ7fbPT.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135148891276206080/img/1UutMdyT_K2AhY0F.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://agentbattle.dev/match/33-tornado-over-the-farm",
+      "code": null
+    },
+    {
+      "id": "opus56-2135213370483921091",
+      "source": "https://x.com/ZryMiller/status/2135213370483921091",
+      "author": "Zach",
+      "handle": "@ZryMiller",
+      "published": "2026-12-22T03:18:32.000Z",
+      "videoId": "2135212919864655872",
+      "video": "https://video.twimg.com/amplify_video/2135212919864655872/vid/avc1/1280x720/AQl-AFNtIL7fZnii.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135212919864655872/img/ZzLVX0MkjG0iQ-jP.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://millzach.github.io/agent-demos/prompts/hanagasumi/",
+      "code": null
+    },
+    {
+      "id": "opus56-2135136242035810661",
+      "source": "https://x.com/timourxyz/status/2135136242035810661",
+      "author": "timour kosters",
+      "handle": "@timourxyz",
+      "published": "2026-12-21T22:12:03.000Z",
+      "videoId": "2135135296060829696",
+      "video": "https://video.twimg.com/amplify_video/2135135296060829696/vid/avc1/1280x720/Gkxs3UdyH2jRPANL.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135135296060829696/img/LT-QAo1JE8Kf2EP2.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://timourkosters.com/experiments/satellites-overhead/v2",
+      "code": null
+    },
+    {
+      "id": "opus56-2135162447145169323",
+      "source": "https://x.com/flxrnc/status/2135162447145169323",
+      "author": "Florence",
+      "handle": "@flxrnc",
+      "published": "2026-12-21T23:56:11.000Z",
+      "videoId": "2135158317680865280",
+      "video": "https://video.twimg.com/amplify_video/2135158317680865280/vid/avc1/1280x720/26L3h9qOgBx7D4Pg.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135158317680865280/img/WrP13VwNMAE_BCya.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://flxrnc.github.io/black-ice/",
+      "code": null
+    },
+    {
+      "id": "opus56-2135236432642048454",
+      "source": "https://x.com/SamGCoder/status/2135236432642048454",
+      "author": "SamG",
+      "handle": "@SamGCoder",
+      "published": "2026-12-22T04:50:10.000Z",
+      "videoId": "2135236207483441152",
+      "video": "https://video.twimg.com/amplify_video/2135236207483441152/vid/avc1/1280x720/AdUjMya45zTodEgc.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135236207483441152/img/RQXLe5uKcGqK-k9u.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://samg-coder.github.io/instar/",
+      "code": "https://github.com/SamG-Coder/instar"
+    },
+    {
+      "id": "opus56-2135514191792574940",
+      "source": "https://x.com/rohit3a/status/2135514191792574940",
+      "author": "rohit",
+      "handle": "@rohit3a",
+      "published": "2026-12-22T23:13:53.000Z",
+      "videoId": "2135514017137565696",
+      "video": "https://video.twimg.com/amplify_video/2135514017137565696/vid/avc1/1280x720/OA6jXtvfxSb9Vvgk.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135514017137565696/img/zRZtWKk2DYNP-Lkk.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "opus56-2135164356388180388",
+      "source": "https://x.com/Izkimar/status/2135164356388180388",
+      "author": "Izkimar",
+      "handle": "@Izkimar",
+      "published": "2026-12-22T00:03:46.000Z",
+      "videoId": "2135161564789362688",
+      "video": "https://video.twimg.com/amplify_video/2135161564789362688/vid/avc1/1280x720/TKHNcczipchoFDnc.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135161564789362688/img/tCUQfm1z4PPHX1s3.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://www.spawn.co/@izkimar/soulgate",
+      "code": null
+    },
+    {
+      "id": "opus56-2135495623927283985",
+      "source": "https://x.com/mkeremturhan/status/2135495623927283985",
+      "author": "Kerem (rate limited)",
+      "handle": "@mkeremturhan",
+      "published": "2026-12-22T22:00:06.000Z",
+      "videoId": "2135495313297149952",
+      "video": "https://video.twimg.com/amplify_video/2135495313297149952/vid/avc1/1280x720/uhxYa5JU9lq5w_Ff.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135495313297149952/img/basVZYFROLDVUAJO.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "opus56-2135176275681542353",
+      "source": "https://x.com/ZazaGDev/status/2135176275681542353",
+      "author": "ZazaG Dev",
+      "handle": "@ZazaGDev",
+      "published": "2026-12-22T00:51:08.000Z",
+      "videoId": "2135160056324804609",
+      "video": "https://video.twimg.com/amplify_video/2135160056324804609/vid/avc1/1280x720/Kl_lpdc4j4b1nN8f.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135160056324804609/img/VCsG1uSCp3Uib8Rh.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://agentbattle.dev/match/31-the-sunken-city",
+      "code": null
+    },
+    {
+      "id": "opus56-2135173248115773480",
+      "source": "https://x.com/derekmeegan/status/2135173248115773480",
+      "author": "derek",
+      "handle": "@derekmeegan",
+      "published": "2026-12-22T00:39:06.000Z",
+      "videoId": "2135172925116542976",
+      "video": "https://video.twimg.com/amplify_video/2135172925116542976/vid/avc1/1280x720/TkO9m2y2jQ8roiKA.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135172925116542976/img/kgXdxiV20ljrd7lr.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://derekmeegan.com/fledge",
+      "code": null
+    },
+    {
+      "id": "opus56-2135120861292265940",
+      "source": "https://x.com/sshayahmet/status/2135120861292265940",
+      "author": "Serik",
+      "handle": "@sshayahmet",
+      "published": "2026-12-21T21:10:56.000Z",
+      "videoId": "2135120614327562240",
+      "video": "https://video.twimg.com/amplify_video/2135120614327562240/vid/avc1/720x1280/7Q4PYoybpMpAZvHc.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135120614327562240/img/envPp6ijikER1Ovf.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://floating-house-opus56.vercel.app",
+      "code": null
+    },
+    {
+      "id": "opus56-2135339056502562887",
+      "source": "https://x.com/Mayuu_France/status/2135339056502562887",
+      "author": "Mayuu_",
+      "handle": "@Mayuu_France",
+      "published": "2026-12-22T11:37:58.000Z",
+      "videoId": "2135338544876998656",
+      "video": "https://video.twimg.com/amplify_video/2135338544876998656/vid/avc1/1280x720/8voWWW-knduF9n4y.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135338544876998656/img/ehjHB9gwAdJJrYWG.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": false
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "opus56-2135410465815863417",
+      "source": "https://x.com/anstapnever/status/2135410465815863417",
+      "author": "anstap",
+      "handle": "@anstapnever",
+      "published": "2026-12-22T16:21:43.000Z",
+      "videoId": "2135409325959229448",
+      "video": "https://video.twimg.com/amplify_video/2135409325959229448/vid/avc1/1280x720/ELBKS5dGzNmIm4rZ.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135409325959229448/img/PXqBFF-hVJjf127H.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": "https://github.com/anstapnever/snow-globe"
+    },
+    {
+      "id": "opus56-2135545688662634687",
+      "source": "https://x.com/Kashiko_AIart/status/2135545688662634687",
+      "author": "かし子🍩",
+      "handle": "@Kashiko_AIart",
+      "published": "2026-12-23T01:19:03.000Z",
+      "videoId": "2135544793468116993",
+      "video": "https://video.twimg.com/amplify_video/2135544793468116993/vid/avc1/720x1280/wg2mq0DZ4f4jdIfN.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135544793468116993/img/AHTNRVhBVdFX78_9.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "opus56-2135211645937000746",
+      "source": "https://x.com/spade3yasu/status/2135211645937000746",
+      "author": "yasu",
+      "handle": "@spade3yasu",
+      "published": "2026-12-22T03:11:41.000Z",
+      "videoId": "2135210738826510336",
+      "video": "https://video.twimg.com/amplify_video/2135210738826510336/vid/avc1/1280x720/AwDo9-6XPF3GHrSt.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135210738826510336/img/JfktOZ6tlmJLwHNd.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": false
+      },
+      "demo": null,
+      "code": "https://github.com/5umm3r/softserve-physics"
+    },
+    {
+      "id": "opus56-2135239517540073578",
+      "source": "https://x.com/xiaozhang0218/status/2135239517540073578",
+      "author": "zan-n3n🍀",
+      "handle": "@xiaozhang0218",
+      "published": "2026-12-22T05:02:26.000Z",
+      "videoId": "2135238381890392064",
+      "video": "https://video.twimg.com/amplify_video/2135238381890392064/vid/avc1/1280x720/RvIzlVdd95makevP.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135238381890392064/img/dgRxGS7dMoaBJvzO.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://kuangcao.zan-n3n.chatgpt.site",
+      "code": null
+    },
+    {
+      "id": "opus56-2135297892994941389",
+      "source": "https://x.com/RyanSael/status/2135297892994941389",
+      "author": "Ryan Sael",
+      "handle": "@RyanSael",
+      "published": "2026-12-22T08:54:24.000Z",
+      "videoId": "2135296895031582720",
+      "video": "https://video.twimg.com/amplify_video/2135296895031582720/vid/avc1/1280x720/NWXyUDX9-3u5_XyB.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135296895031582720/img/F2Hk9g9Hfc2wLvCr.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://sael.net/one-arc",
+      "code": null
+    },
+    {
+      "id": "opus56-2135245107645587618",
+      "source": "https://x.com/tsuyatsuyatt/status/2135245107645587618",
+      "author": "つやっと🍎",
+      "handle": "@tsuyatsuyatt",
+      "published": "2026-12-22T05:24:39.000Z",
+      "videoId": "2135244517343481856",
+      "video": "https://video.twimg.com/amplify_video/2135244517343481856/vid/avc1/720x788/OoIM4hACxPuTa9q5.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135244517343481856/img/OTvMPPmPrSrsapbZ.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://tsuyatt.com/games/moji-race/",
+      "code": null
+    },
+    {
+      "id": "opus56-2135258329379377168",
+      "source": "https://x.com/Densitylucky/status/2135258329379377168",
+      "author": "Density | AI 魔法师",
+      "handle": "@Densitylucky",
+      "published": "2026-12-22T06:17:11.000Z",
+      "videoId": "2135231660631425024",
+      "video": "https://video.twimg.com/amplify_video/2135231660631425024/vid/avc1/1280x720/DvW0gHqtDHcsUvlZ.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135231660631425024/img/idLk0wWp75MDtQUe.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://water-boat-ride.vercel.app/",
+      "code": null
+    },
+    {
+      "id": "opus56-2135186564065972542",
+      "source": "https://x.com/clockendbader/status/2135186564065972542",
+      "author": "bader",
+      "handle": "@clockendbader",
+      "published": "2026-12-22T01:32:01.000Z",
+      "videoId": "2135182203034161153",
+      "video": "https://video.twimg.com/amplify_video/2135182203034161153/vid/avc1/1280x720/ilgrBRKW_roqxB4y.mp4?tag=14",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135182203034161153/img/UrNiFr-TeIazeKQD.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": false
+      },
+      "demo": "https://nshrab.app/",
+      "code": null
+    },
+    {
+      "id": "opus56-2135184931470835934",
+      "source": "https://x.com/maxliebscher/status/2135184931470835934",
+      "author": "Max Liebscher",
+      "handle": "@maxliebscher",
+      "published": "2026-12-22T01:25:32.000Z",
+      "videoId": "2135184158024458240",
+      "video": "https://video.twimg.com/amplify_video/2135184158024458240/vid/avc1/1280x720/VUYNFtKWOoU-h-sg.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135184158024458240/img/xSr616BqDCZy6HRW.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://maxliebscher.github.io/FoodsJS/",
+      "code": "https://github.com/maxliebscher/FoodsJS"
+    },
+    {
+      "id": "opus56-2135370333368770569",
+      "source": "https://x.com/yoerendev/status/2135370333368770569",
+      "author": "yoeren",
+      "handle": "@yoerendev",
+      "published": "2026-12-22T13:42:15.000Z",
+      "videoId": "2135369236411457536",
+      "video": "https://video.twimg.com/amplify_video/2135369236411457536/vid/avc1/1280x720/zi8BNwtYx3BctZCm.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135369236411457536/img/GIaZLVGrFZmquxV8.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": "https://github.com/VideoCookbook/pterosaur-hunt"
+    },
+    {
+      "id": "opus56-2135516186905395213",
+      "source": "https://x.com/mindblown_ai/status/2135516186905395213",
+      "author": "Mindblown 🤯",
+      "handle": "@mindblown_ai",
+      "published": "2026-12-22T23:21:49.000Z",
+      "videoId": "2135494612626108416",
+      "video": "https://video.twimg.com/amplify_video/2135494612626108416/vid/avc1/1280x720/tD59MUqn8VZtpRK0.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135494612626108416/img/rnRjyubzWOnI180W.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://tiny-wild.mindblown.ai",
+      "code": null
+    },
+    {
+      "id": "opus56-2135542737940181016",
+      "source": "https://x.com/pa_pa_cat/status/2135542737940181016",
+      "author": "Shangzhan Zhang",
+      "handle": "@pa_pa_cat",
+      "published": "2026-12-23T01:07:19.000Z",
+      "videoId": "2135540896082845696",
+      "video": "https://video.twimg.com/amplify_video/2135540896082845696/vid/avc1/1280x720/_sBzwNg_EXuPPRDJ.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135540896082845696/img/PsGjPvJR1bDMEReN.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "opus56-2135183937479778382",
+      "source": "https://x.com/Laytajor/status/2135183937479778382",
+      "author": "Infinite Games",
+      "handle": "@Laytajor",
+      "published": "2026-12-22T01:21:35.000Z",
+      "videoId": "2135181619539439616",
+      "video": "https://video.twimg.com/amplify_video/2135181619539439616/vid/avc1/1280x720/xeKr9vJt24SQfzOr.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135181619539439616/img/-arkGwglXevBJS-C.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://remix.gg/g/everwick",
+      "code": null
+    },
+    {
+      "id": "opus56-2135185464768504193",
+      "source": "https://x.com/quimedesu/status/2135185464768504193",
+      "author": "Ark",
+      "handle": "@quimedesu",
+      "published": "2026-12-22T01:27:39.000Z",
+      "videoId": "2135183906311741440",
+      "video": "https://video.twimg.com/amplify_video/2135183906311741440/vid/avc1/1460x720/tRsqbftDtx2C3_kJ.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135183906311741440/img/deKQ0TOBp3FNGWWL.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://quimmedes.github.io/threnody/",
+      "code": null
+    },
+    {
+      "id": "opus56-2135194700147785895",
+      "source": "https://x.com/satvikps/status/2135194700147785895",
+      "author": "Satvik Paramkusham",
+      "handle": "@satvikps",
+      "published": "2026-12-22T02:04:21.000Z",
+      "videoId": "2135192486872223745",
+      "video": "https://video.twimg.com/amplify_video/2135192486872223745/vid/avc1/1280x720/_2gPd5CsPQ-y0mvM.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135192486872223745/img/hiNFpU6AwbiJ2TkK.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": false
+      },
+      "demo": "https://sat-library.vercel.app/#/diegetic-physics/same-sheep-one-thread",
+      "code": null
+    },
+    {
+      "id": "opus56-2135369693791916341",
+      "source": "https://x.com/xiaozhang0218/status/2135369693791916341",
+      "author": "zan-n3n🍀",
+      "handle": "@xiaozhang0218",
+      "published": "2026-12-22T13:39:42.000Z",
+      "videoId": "2135366927094865920",
+      "video": "https://video.twimg.com/amplify_video/2135366927094865920/vid/avc1/1280x720/rf62e7Wh3aT6zCH4.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135366927094865920/img/X-R2y86tZlVVbowR.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://shenxian-dajia.zan-n3n.chatgpt.site",
+      "code": null
+    },
+    {
+      "id": "opus56-2135208258235429367",
+      "source": "https://x.com/srikanthvaluri/status/2135208258235429367",
+      "author": "Sree",
+      "handle": "@srikanthvaluri",
+      "published": "2026-12-22T02:58:13.000Z",
+      "videoId": "2135204366126923776",
+      "video": "https://video.twimg.com/amplify_video/2135204366126923776/vid/avc1/1280x720/miCIxdual3USL-Rx.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135204366126923776/img/qXoev1LlWEz7e-fQ.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://vsrikanth05.github.io/ai-3d-benchmarks/aetheria.html",
+      "code": null
+    },
+    {
+      "id": "opus56-2135524166258524402",
+      "source": "https://x.com/cosmoscharf/status/2135524166258524402",
+      "author": "Cosmo Scharf",
+      "handle": "@cosmoscharf",
+      "published": "2026-12-22T23:53:32.000Z",
+      "videoId": "2135388658396176384",
+      "video": "https://video.twimg.com/amplify_video/2135388658396176384/vid/avc1/1280x720/fLnTDVTHMgBc1x_f.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135388658396176384/img/CemJPLIpSXaaP0eP.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "opus56-2135294161683415415",
+      "source": "https://x.com/amitpsahu/status/2135294161683415415",
+      "author": "Amit",
+      "handle": "@amitpsahu",
+      "published": "2026-12-22T08:39:34.000Z",
+      "videoId": "2135294019177730048",
+      "video": "https://video.twimg.com/amplify_video/2135294019177730048/vid/avc1/1496x720/l-ns15ANWrCFbmjm.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135294019177730048/img/S_CFxWgK8RrcXgW2.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": false
+      },
+      "demo": "https://orangescrum.com/whats-new",
+      "code": null
+    },
+    {
+      "id": "opus56-2135409953326457166",
+      "source": "https://x.com/thegenioo/status/2135409953326457166",
+      "author": "Hamza",
+      "handle": "@thegenioo",
+      "published": "2026-12-22T16:19:41.000Z",
+      "videoId": "2135408295301296129",
+      "video": "https://video.twimg.com/amplify_video/2135408295301296129/vid/avc1/1152x720/pFxGagWfuakZN4ph.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135408295301296129/img/kwFpAAT9cIPswqy6.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": "https://popup-war.wespeaky.workers.dev",
+      "code": null
+    },
+    {
+      "id": "opus56-2135551444191437179",
+      "source": "https://x.com/yeemio/status/2135551444191437179",
+      "author": "Yeemio",
+      "handle": "@yeemio",
+      "published": "2026-12-23T01:41:55.000Z",
+      "videoId": "2135547979969032192",
+      "video": "https://video.twimg.com/amplify_video/2135547979969032192/vid/avc1/1280x720/Kp9EW_Ql4bg5rJiY.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135547979969032192/img/nWUcRiNyt0bjLlto.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "opus56-2135542322637181206",
+      "source": "https://x.com/kimura_0314/status/2135542322637181206",
+      "author": "きむら",
+      "handle": "@kimura_0314",
+      "published": "2026-12-23T01:05:40.000Z",
+      "videoId": "2135541298560131072",
+      "video": "https://video.twimg.com/amplify_video/2135541298560131072/vid/avc1/1280x720/syuZ7pPu7ihVKwst.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135541298560131072/img/1ZBzkypl8Ew4JbPj.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "opus56-2135542866332320126",
+      "source": "https://x.com/tanabe_fragm/status/2135542866332320126",
+      "author": "タナベ | AI動画 × マーケティング",
+      "handle": "@tanabe_fragm",
+      "published": "2026-12-23T01:07:50.000Z",
+      "videoId": "2135542126171893761",
+      "video": "https://video.twimg.com/amplify_video/2135542126171893761/vid/avc1/720x1280/JWabKXRcar41AQNG.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135542126171893761/img/zu-o02xsCgdGrH3j.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "opus56-2135535658781618446",
+      "source": "https://x.com/koyuri1900/status/2135535658781618446",
+      "author": "1900 koyuri",
+      "handle": "@koyuri1900",
+      "published": "2026-12-23T00:39:12.000Z",
+      "videoId": "2135535542997835776",
+      "video": "https://video.twimg.com/amplify_video/2135535542997835776/vid/avc1/1280x720/nQ-KhOL-qyEwEkvj.mp4?tag=14",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135535542997835776/img/-jhhOp1J4cqEhcve.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "opus56-2135514145067786376",
+      "source": "https://x.com/rutgermegahertz/status/2135514145067786376",
+      "author": "Rutger",
+      "handle": "@rutgermegahertz",
+      "published": "2026-12-22T23:13:42.000Z",
+      "videoId": "2135513990025334785",
+      "video": "https://video.twimg.com/amplify_video/2135513990025334785/vid/avc1/1280x720/0IaRpWmX8Z3UX5jd.mp4?tag=14",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135513990025334785/img/EhzMyPjQLFL3S_dD.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "opus56-2135546777533362189",
+      "source": "https://x.com/histaarmy/status/2135546777533362189",
+      "author": "⤴︎",
+      "handle": "@histaarmy",
+      "published": "2026-12-23T01:23:22.000Z",
+      "videoId": "2135546582703493120",
+      "video": "https://video.twimg.com/amplify_video/2135546582703493120/vid/avc1/1280x720/eE5WJXH0lchJ93jJ.mp4?tag=14",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135546582703493120/img/KEVqCf_EAP3k3qR4.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "opus56-2135494393914425713",
+      "source": "https://x.com/rockpoppocom/status/2135494393914425713",
+      "author": "ロックポッポ｜AI実験室",
+      "handle": "@rockpoppocom",
+      "published": "2026-12-22T21:55:13.000Z",
+      "videoId": "2135494348183855104",
+      "video": "https://video.twimg.com/amplify_video/2135494348183855104/vid/avc1/1280x720/uI_npdVz7OBoCqfo.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135494348183855104/img/yzr6sqi9PbZGL7JS.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": false
+      },
+      "demo": null,
+      "code": null
+    },
+    {
+      "id": "opus56-2135547762628346279",
+      "source": "https://x.com/cesargdm/status/2135547762628346279",
+      "author": "César ☕️",
+      "handle": "@cesargdm",
+      "published": "2026-12-23T01:27:17.000Z",
+      "videoId": "2135547634630750208",
+      "video": "https://video.twimg.com/amplify_video/2135547634630750208/vid/avc1/1564x720/9CjEzWmI17WLwyh8.mp4?tag=29",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135547634630750208/img/qVtv4EhSuSo_hwYx.jpg",
+      "probe": {
+        "exit": 0,
+        "hasAudio": true
+      },
+      "demo": null,
+      "code": null
+    }
+  ]
+}

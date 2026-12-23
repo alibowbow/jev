@@ -1,6 +1,6 @@
 # AI Showcase
 
-A Korean collection of published Jev, Claude Opus 5.5, GPT-6 Astra, Fable 5.1, Sonnet 5.5 and Gemini 4 Argon demonstrations, plus community posts attributed by their authors to Fable 5.5. Independent of the model providers.
+A Korean collection of published Jev, Claude Opus 5.6 and 5.5, GPT-6.3 Astra, GPT-6 Astra, Fable 5.1, Sonnet 5.5 and Gemini 4 Argon demonstrations, plus community posts attributed by their authors to Fable 5.5. Independent of the model providers.
 
 ## Features
 
@@ -94,3 +94,9 @@ Both Sonnet pages share `assets/app.js`; their bookmarks use `sonnet-showcase:sa
 [Open OpenAI Decisions](https://alibowbow.github.io/jev/decisions.html): 30 source-backed records covering OpenAI's internal use, partner reports, published community prototypes, three official interactive demos, and implementation examples. Creator-reported results, actual adoption, and illustrative recipes are explicitly distinguished; the page includes local bookmarks, category, source and format filters, keyword search, and links to original reports, videos, code and demos.
 
 The overview records the GA announcement and dated input pricing; cache writes and other workflow costs may apply. The collection does not call the API or establish the performance of the linked examples. Locally authored SVG covers are editorial illustrations, not screenshots of the source projects. See [the source and validation ledger](docs/decisions-2026-10-29.md).
+
+## Opus 5.6 and GPT-6.3 Astra collections
+
+[Open Opus 5.6](https://alibowbow.github.io/jev/opus56.html) (93 cases, 41 with a live demo) and [open GPT-6.3 Astra](https://alibowbow.github.io/jev/astra63.html) (116 cases, 17 with a live demo). Every case is an X post published after the model's official release that names the model and carries its original video. Pre-release posts that claimed early access or silent routing are excluded.
+
+Production time, cost and prompt counts are the posters' own claims; no workflow was reproduced and the model behind each post was not independently identified. Data lives in `assets/opus56-data.js` and `assets/astra63-data.js`, both exposed as `window.RELEASE_ATLAS`; bookmarks use separate storage keys. See [selection and validation notes](docs/releases-2026-12-23.md).
